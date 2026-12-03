@@ -1,33 +1,36 @@
-- refmatID: PhlMDC
-  IGSN:
-  name: MDC phlogopite
-  description: Biotite (phlogopite) mica from Bekily Madagascar
-  material: mica
-  aliases: [MDC, MDCphl, MDCmica]
-  notes: Used as a reference material for Rb-Sr geochronology; isochronous
-  references:
-    [
-      HogmalmEtAl2017 doi.org/10.1039/c6ja00362a,
-      RedaaEtAl2021 doi.org/10.1039/d0ja00299b,
-      RedaaEtAl2022 doi.org/10.1111/ggr.12467,
-    ]
-  elemental_concentrations:
-  isotopic_abundances:
-  isotopic_ratios:
-    Sr87Sr86i:
-      isotope1: Sr87
-      isotope2: Sr86
-      value: 0.72607
-      uncertainty: 0.00035
-      ratio_type: atomic
-    Sr86Sr87i:
-      isotope1: Sr86
-      isotope2: Sr87
-      value: 1.37728
-      uncertainty: 0.00066
-      ratio_type: atomic
-  age_data:
-    RbSr:
-      value: 519.4
-      uncertainty: 6.5
-      units: Maʸʳ
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+#
+# SPDX-License-Identifier: MPL-2.0
+refmatID: PhlMDC
+IGSN:
+name: MDC phlogopite
+description: Biotite (phlogopite) mica from Bekily Madagascar
+material: mica
+aliases: [MDC, MDCphl, MDCmica]
+notes: Used as a reference material for Rb-Sr geochronology; isochronous
+references:
+  [
+    HogmalmEtAl2017 doi.org/10.1039/c6ja00362a,
+    RedaaEtAl2021 doi.org/10.1039/d0ja00299b,
+    RedaaEtAl2022 doi.org/10.1111/ggr.12467,
+  ]
+elemental_concentrations:
+isotopic_abundances:
+isotopic_ratios:
+  Sr87Sr86i:
+    isotope1: Sr87
+    isotope2: Sr86
+    value: 0.72607
+    uncertainty: 0.00035
+    ratio_type: atomic
+  Sr86Sr87i:
+    isotope1: Sr86
+    isotope2: Sr87
+    value: 1.37728
+    uncertainty: 0.00066
+    ratio_type: atomic
+age_data:
+  RbSr:
+    value: 519.4
+    uncertainty: 6.5
+    units: Ma

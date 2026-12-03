@@ -1,39 +1,42 @@
-- refmatID: pnpMicaMg
-  IGSN:
-  name: Mica-Mg
-  description: Nano-particulate pressed powder pellet of CRPG Mica-Mg
-  material: Nano-particulate pressed powder pellet
-  aliases: [MicaMg, MicaMg-NP, Mica-Mg, Mica-Mg-NP, Mica Mg]
-  notes: Used as a reference material for Rb-Sr geochronology; is homogenous at nanogram scale
-  references:
-    [
-      Govindaraju1995 doi.org/10.1111/j.1751-908X.1995.tb00164.x,
-      HogmalmEtAl2017 doi.org/10.1039/c6ja00362a,
-      RedaaEtAl2021 doi.org/10.1039/d0ja00299b,
-    ]
-  elemental_concentrations:
-  isotopic_abundances:
-  isotopic_ratios:
-    Sr87Sr86:
-      isotope1: Sr87
-      isotope2: Sr86
-      value: 1.8525
-      uncertainty: 0.0024
-      ratio_type: atomic
-    Sr86Sr87:
-      isotope1: Sr86
-      isotope2: Sr87
-      value: 0.53981
-      uncertainty: 0.0007
-      ratio_type: atomic
-    Rb87Sr86:
-      isotope1: Rb87
-      isotope2: Sr86
-      value: 154.6
-      uncertainty: 1.93
-      ratio_type: atomic
-  age_data:
-    RbSr:
-      value: 519.4
-      uncertainty: 6.5
-      units: Maʸʳ
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+#
+# SPDX-License-Identifier: MPL-2.0
+refmatID: pnpMicaMg
+IGSN:
+name: Mica-Mg
+description: Nano-particulate pressed powder pellet of CRPG Mica-Mg
+material: Nano-particulate pressed powder pellet
+aliases: [MicaMg, MicaMg-NP, Mica-Mg, Mica-Mg-NP, Mica Mg]
+notes: Used as a reference material for Rb-Sr geochronology; is homogenous at nanogram scale
+references:
+  [
+    Govindaraju1995 doi.org/10.1111/j.1751-908X.1995.tb00164.x,
+    HogmalmEtAl2017 doi.org/10.1039/c6ja00362a,
+    RedaaEtAl2021 doi.org/10.1039/d0ja00299b,
+  ]
+elemental_concentrations:
+isotopic_abundances:
+isotopic_ratios:
+  Sr87Sr86:
+    isotope1: Sr87
+    isotope2: Sr86
+    value: 1.8525
+    uncertainty: 0.0024
+    ratio_type: atomic
+  Sr86Sr87:
+    isotope1: Sr86
+    isotope2: Sr87
+    value: 0.53981
+    uncertainty: 0.0007
+    ratio_type: atomic
+  Rb87Sr86:
+    isotope1: Rb87
+    isotope2: Sr86
+    value: 154.6
+    uncertainty: 1.93
+    ratio_type: atomic
+age_data:
+  RbSr:
+    value: 519.4
+    uncertainty: 6.5
+    units: Ma
