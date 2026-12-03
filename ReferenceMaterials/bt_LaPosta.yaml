@@ -1,0 +1,24 @@
+- refmatID: BtLaPosta
+  IGSN:
+  name: La Posta biotite
+  description: Biotite from the La Posta biotite intrusion, Peninsular Ranges batholiths, California
+  material: mica
+  aliases: [LaPosta, La Posta, La Posta Bt, LaPostaBt]
+  notes: Used as the matrix correction material or as an accuracy check reference material for Rb-Sr geochronology; isochronous.
+  references: [
+      OlierookEtAl2026 doi.org/10.1111/ggr.70061
+    ]
+  elemental_concentrations:
+  isotopic_abundances:
+  isotopic_ratios:
+    Sr87Sr86i:
+      isotope1: Sr87
+      isotope2: Sr86
+      value: 0.70495
+      uncertainty: 0.00019
+      ratio_type: atomic
+  age_data:
+    RbSr:
+      value: 91.30
+      uncertainty: 0.25
+      units: Maʸʳ

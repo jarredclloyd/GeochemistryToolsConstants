@@ -1,0 +1,31 @@
+- refmatID: BtKola
+  IGSN:
+  name: Kola biotite
+  description: Biotite assumed to be from the Kovdor massif, Kola Peninsula
+  material: mica
+  aliases: [Kola, KolaBt, KolaPhl, PhlKola]
+  notes: Used as the matrix correction material or as an accuracy check reference material for Rb-Sr geochronology; isochronous; expected age from apatite, baddeleyite, and Rb-Sr mineral ages of olivinite and pyroxenite; isochronous
+  references: [
+      AmelinZaitsev2002 doi.org/10.1016/S0016-7037(02)00831-1
+      ThomsonEtAl2012 doi.org/10.1029/2011GC003928,
+    ]
+  elemental_concentrations:
+  isotopic_abundances:
+  isotopic_ratios:
+    Sr87Sr86i:
+      isotope1: Sr87
+      isotope2: Sr86
+      value: 0.70370
+      uncertainty: 0.0009
+      ratio_type: atomic
+    Sr86Sr87i:
+      isotope1: Sr86
+      isotope2: Sr87
+      value: 1.4211
+      uncertainty: 0.0018
+      ratio_type: atomic
+  age_data:
+    RbSr:
+      value: 378
+      uncertainty: 1.5
+      units: Maʸʳ
