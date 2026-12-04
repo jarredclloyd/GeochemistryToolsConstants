@@ -1,71 +1,82 @@
-# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+– SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
 #
-# SPDX-License-Identifier: MPL-2.0
+# SPDX-License-Identifier: CC-BY-4.0
 
-#yaml-language-server: $schema=/https://raw.githubusercontent.com/jarredclloyd/GeoscienceMassSpectrometers/main/SchemasRadionuclides.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/Radionuclides.schema.json
+
 schema: Radionuclide
 schema_version: 1.0.0
 
-U238:
-  category: long-lived
-  element: U
-  mass_number: 238
-  series: uranium238
-  adopted_decay_constant: IUGS2022
-  geochronology_systems:
-    - U-Pb
-    - U-Th-Pb
+key: U238
+classification:
+  stable: false
+  primordial: true
+  radiogenic: false
+  cosmogenic: false
+  synthetic: false
+  extinct: false
+  geochronologically_relevant: true
 
-  references:
-    JaffeyEtAl1971:
-      doi: 10.1103/PhysRevC.4.1889
-      citation: Jaffey et al. (1971). Phys. Rev. C, 4(5):1889–1906
+category: long-lived
+element: U
+mass_number: 238
+series: uranium238
+adopted_decay_constant: IUGS2022
+geochronology_systems:
+  - U–Pb
+  - U–Th–Pb
 
-    SteigerJager1977:
-      doi: 10.1016/0012-821X(77)90060-7
-      citation: Steiger & Jäger (1977). Earth Planet. Sci. Lett., 36(3):359–362
+decays:
+  - child: Pb206
+    stable: true
+    mode: alpha
+    branch:
+      value: 1.0
+      uncertainty: 0.0
 
-    SchonEtAl2004:
-      doi: 10.1016/j.apradiso.2003.11.027
-      citation: Schön et al. (2004). Appl. Radiat. Isot., 60(2):263–273
+decay_constant:
+  IUGS2022:
+    reference: VillaEtAl2022
+    value: 4.915629820206819e-18
+    uncertainty: 1.0561073847768829e-20
+    units: s^-1
+    notes:
+      - This value is the IUGS 2022 recommended decay constant for U-238, based on a comprehensive review of available data.
 
-    VillaEtAl2016:
-      doi: 10.1016/j.gca.2015.10.011
-      citation: Villa et al. (2016). Geochim. Cosmochim. Acta, 172:387–392
+  NUBASE2020:
+    reference: KondevEtAl2021
+    value: 4.921572450952529e-18
+    uncertainty: 3.3082494628854108e-21
+    units: s^-1
 
-    VillaEtAl2022:
-      doi: 10.1515/pac-2021-1202
-      citation: Villa et al. (2022). Pure Appl. Chem., 94(9):1085–1092
+  IUGS1977:
+    reference: SteigerJager1977
+    value: 4.915629820206818e-18
+    uncertainty: 5.280536923884414e-21
+    units: s^-1
 
-    KondevEtAl2021:
-      doi: 10.1088/1674-1１37/abddae
-      citation: Kondev et al. (202１). Chin. Phys. C, 45(3):3001
+references:
+  JaffeyEtAl1971:
+    doi: 10.1103/PhysRevC.4.1889
+    citation: Jaffey et al. (1971). Phys. Rev. C, 4(5):1889–1906
 
-  decay_constant:
-    IUGS2022:
-      reference: VillaEtAl2022
-      value: 4.915629820206819e-18
-      uncertainty: 1.0561073847768829e-20
-      units: s^-1
-      notes:
-        - "This value is the IUGS 2022 recommended decay constant for U-238, based on a comprehensive review of available data."
+  SteigerJager1977:
+    doi: 10.1016/0012-821X(77)90060-7)90060-7
+    citation: Steiger & Jäger (1977). Earth Planet. Sci. Lett., 36(3):359–362
 
-    NUBASE2020:
-      reference: KondevEtAl2021
-      value: 4.921572450952529e-18
-      uncertainty: 3.3082494628854108e-21
-      units: s^-1
+  SchonEtAl2004:
+    doi: 10.1016/j.apradiso.2003.11.027
+    citation: Schön et al. (2004). Appl. Radiat. Isot., 60(2):263–273
 
-    IUGS1977:
-      reference: SteigerJager1977
-      value: 4.915629820206818e-18
-      uncertainty: 5.280536923884414e-21
-      units: s^-1
+  VillaEtAl2016:
+    doi: 10.1016/j.gca.2015.10.011
+    citation: Villa et al. (2016). Geochim. Cosmochim. Acta, 172:387–392
 
-  decays:
-    - child: Pb206
-      stable: true
-      mode: alpha
-      branch:
-        value: 1.0
-        uncertainty: 0.0
+  VillaEtAl2022:
+    doi: 10.1515/pac-2021-1202
+    citation: Villa et al. (2022). Pure Appl. Chem., 94(9):1085–1092
+
+  KondevEtAl2021:
+    doi: 10.1088/1674-1１37/abddae
+    citation: Kondev et al. (202１). Chin. Phys. C, 45(3):3001

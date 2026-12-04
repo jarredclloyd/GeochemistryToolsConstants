@@ -1,0 +1,55 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd 83tqjge4e@mozmail.com
+
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/Radionuclides.schema.json
+
+schema: Radionuclide
+schema_version: 1.0.0
+
+key: Th232
+classification:
+  stable: false
+  primordial: true
+  radiogenic: false
+  cosmogenic: false
+  synthetic: false
+  extinct: false
+  geochronologically_relevant: true
+
+category: long-lived
+element: Th
+mass_number: 232
+series: thorium232
+adopted_decay_constant: IUGS1977
+geochronology_systems:
+  - Th–Pb
+
+decays:
+  - child: Pb208
+    branch:
+      value: 1.0
+      uncertainty: 0.0
+    mode: alpha
+    stable: true
+
+decay_constant:
+  NUBASE2020:
+    reference: KondevEtAl2021
+    units: s^-1
+    value: 1.5689269891857954e-18
+    uncertainty: 1.120662135132711e-20
+  IUGS1977:
+    reference: SteigerJager1977
+    units: s^-1
+    value: 1.567768144599082e-18
+    uncertainty: 1.567768144599082e-20
+
+references:
+  KondevEtAl2021:
+    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
+    doi: 10.1088/1674-1137/abddae
+  SteigerJager1977:
+    citation: Steiger & Jäger (1977). Earth Planet. Sci. Lett., 36(3):359–362.
+    doi: 10.1016/0012-821X(77)90060-7

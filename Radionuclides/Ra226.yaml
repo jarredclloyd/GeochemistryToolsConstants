@@ -1,0 +1,48 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd 83tqjge4e@mozmail.com
+
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/Radionuclides.schema.json
+
+schema: Radionuclide
+schema_version: 1.0.0
+
+key: Ra226
+classification:
+  stable: false
+  primordial: false
+  radiogenic: true
+  cosmogenic: false
+  synthetic: false
+  extinct: false
+  geochronologically_relevant: true
+
+category: intermediate
+element: Ra
+mass_number: 226
+series: uranium238
+adopted_decay_constant: NUBASE2020
+geochronology_systems:
+  - U–series
+  - Ra–Th
+
+decays:
+  - child: Rn222
+    mode: alpha
+    stable: false
+    branch:
+      value: 1.0
+      uncertainty: 0.0
+
+decay_constant:
+  NUBASE2020:
+    reference: KondevEtAl2021
+    units: s^-1
+    value: 1.3728405239848391e-11
+    uncertainty: 5.981875921502567e-14
+
+references:
+  KondevEtAl2021:
+    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
+    doi: 10.1088/1674-1137/abddae

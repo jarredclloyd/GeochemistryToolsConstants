@@ -1,0 +1,60 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd 83tqjge4e@mozmail.com
+
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/Radionuclides.schema.json
+
+schema: Radionuclide
+schema_version: 1.0.0
+
+key: Sm146
+classification:
+  stable: false
+  primordial: false
+  radiogenic: false
+  cosmogenic: false
+  synthetic: false
+  extinct: true
+  geochronologically_relevant: true
+
+category: extinct
+element: Sm
+series: none
+mass_number: 146
+adopted_decay_constant: MeissnerEtAl1987
+geochronology_systems:
+  - Sm–Nd
+
+decays:
+  - child: Nd142
+    stable: true
+    mode: alpha
+    branch:
+      value: 1.0
+      uncertainty: 0.0
+decay_constant:
+  MeissnerEtAl1987:
+    reference: MeissnerEtAl1987
+    units: s^-1
+    value: 2.1304082178108757e-16
+    uncertainty: 9.298580970076568e-18
+  NUBASE2020:
+    reference: KondevEtAl2021
+    units: s^-1
+    value: 3.230143801264873e-16
+    uncertainty: 3.32514803071384e-17
+
+references:
+  KondevEtAl2021:
+    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
+    doi: 10.1088/1674-1137/abddae
+  VillaEtAl2020:
+    citation: Villa et al. (2020). Geochim. et Cosmochim. Acta, 285:70–77.
+    doi: 10.1016/j.gca.2020.06.022
+  MeissnerEtAl1987:
+    citation: Meissner et al. (1987). Z. Phys. At. Nucl., 327(2):171–174.
+    doi: 10.1007/BF01292406
+  VillaEtAl2022:
+    citation: Villa et al. (2022). Pure Appl. Chem., 94(9):1085–1092.
+    doi: 10.1515/pac-2021-1202

@@ -1,0 +1,66 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd 83tqjge4e@mozmail.com
+
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/Radionuclides.schema.json
+
+schema: Radionuclide
+schema_version: 1.0.0
+
+key: U234
+classification:
+  stable: false
+  primordial: false
+  radiogenic: true
+  cosmogenic: false
+  synthetic: false
+  extinct: false
+  geochronologically_relevant: true
+
+category: long-lived
+element: U
+mass_number: 234
+series: uranium238
+adopted_decay_constant: IUGS2022
+geochronology_systems:
+  - U–Th
+
+decays:
+  - child: Th230
+    mode: alpha
+    stable: false
+    branch:
+      value: 1.0
+      uncertainty: 0.0
+
+decay_constant:
+  NUBASE2020:
+    reference: KondevEtAl2021
+    units: s^-1
+    value: 8.947037820204129e-14
+    uncertainty: 2.186648754428708e-16
+  ChengEtAl2013:
+    reference: ChengEtAl2013
+    units: s^-1
+    value: 8.942759664335861e-14
+    uncertainty: 9.570007082164909e-17
+  IUGS2022:
+    reference: VillaEtAl2022
+    units: s^-1
+    value: 8.959523021112237e-14
+    uncertainty: 2.23405794467757e-16
+
+references:
+  KondevEtAl2021:
+    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
+    doi: 10.1088/1674-1137/abddae
+  VillaEtAl2016:
+    citation: Villa et al. (2016). Geochim. Cosmochim. Acta, 172:387–392.
+    doi: 10.1016/j.gca.2015.10.011
+  ChengEtAl2013:
+    citation: Cheng et al. (2013). Earth Planet. Sci. Lett., 371-372:82-91.
+    doi: 10.1016/j.epsl.2013.04.006
+  VillaEtAl2022:
+    citation: Villa et al. (2022). Pure Appl. Chem., 94(9):1085–1092.
+    doi: 10.1515/pac-2021-1202

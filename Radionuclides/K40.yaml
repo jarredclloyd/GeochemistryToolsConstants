@@ -1,0 +1,104 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
+#
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/Radionuclides.schema.json
+
+schema: Radionuclide
+schema_version: 1.0.0
+
+
+key: K40
+classification:
+  stable: false
+  primordial: true
+  radiogenic: false
+  cosmogenic: false
+  synthetic: false
+  extinct: false
+  geochronologically_relevant: true
+
+category: long-lived
+element: K
+mass_number: 40
+series: none
+adopted_decay_constant: CarterEtAl2025
+geochronology_systems:
+  - K–Ca
+  - K–Ar
+
+decays:
+  - child: Ca40
+    stable: true
+    branch:
+      value: 0.8944
+      uncertainty: 0.0019
+    mode: beta_minus
+  - child: Ar40
+    stable: true
+    branch:
+      value: 0.1056
+      uncertainty: 0.0019
+    mode: beta_plus
+
+decay_constant:
+  NUBASE2020:
+    reference: KondevEtAl2021
+    units: s^-1
+    value: 1.7600142506891937e-17
+    uncertainty: 4.230803487233639e-20
+  NaumenkoDezesEtAl2018:
+    reference: NaumenkoDezesEtAl2018
+    units: s^-1
+    value: 1.740030095634686e-17
+    uncertainty: 2.2182135620912292e-20
+  CarterEtAl2025:
+    reference: CarterEtAl2025
+    units: s^-1
+    value: 1.7442138242489144e-17
+    uncertainty: 1.7219412275335298e-20
+  RenneEtAl2010:
+    reference: RenneEtAl2010
+    units: s^-1
+    value: 1.752547157877915e-17
+    uncertainty: 8.552914541557849e-20
+  IUGS1977:
+    reference: SteigerJager1977
+    units: s^-1
+    value: 1.7564707075316247e-17
+    uncertainty: 3.1688087814028946e-20
+  KossertEtAl2022:
+    reference: KossertEtAl2022
+    units: s^-1
+    value: 1.744212981961551e-17
+    uncertainty: 3.4223865784645814e-20
+
+references:
+  KondevEtAl2021:
+    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
+    doi: 10.1088/1674-1137/abddae
+  StukelEtAl2023:
+    citation: Stukel et al. (2023). Phys. Rev. Lett., 131(5):52503.
+    doi: 10.1103/PhysRevLett.131.052503
+  NaumenkoDezesEtAl2018:
+    citation: Naumenko-Dèzes et al. (2018). Geochim. Cosmochim. Acta, 220:235–247.
+    doi: 10.1016/j.gca.2017.09.041
+  HariaszEtAl2023:
+    citation: Hariasz et al. (2023). Phys. Rev. C, 108(1):14327.
+    doi: 10.1103/PhysRevC.108.014327
+  CarterEtAl2025:
+    citation: Carter et al. (2025). Geochim. Cosmochim. Acta, 397:149–163.
+    doi: 10.1016/j.gca.2025.03.024
+  RenneEtAl2010:
+    citation: Renne et al. (2010). Geochim. Cosmochim. Acta, 74(18):5349–5367.
+    doi: 10.1016/j.gca.2010.06.017
+  SteigerJager1977:
+    citation: Steiger & Jäger (1977). Earth Planet. Sci. Lett., 36(3):359–362.
+    doi: 10.1016/0012-821X(77)90060-7
+  BeckinsaleEtAl1969:
+    citation: Beckinsale et al. (1969). Earth Planet. Sci. Lett., 6(4):289–294.
+    doi: 10.1016/0012-821X(69)90170-8
+  KossertEtAl2022:
+    citation: Kossert et al. (2022). Appl. Radiat. Isot., 188:110362.
+    doi: 10.1016/j.apradiso.2022.110362

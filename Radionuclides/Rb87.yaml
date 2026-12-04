@@ -1,0 +1,66 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd 83tqjge4e@mozmail.com
+
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/Radionuclides.schema.json
+
+schema: Radionuclide
+schema_version: 1.0.0
+
+key: Rb87
+classification:
+  stable: false
+  primordial: true
+  radiogenic: false
+  cosmogenic: false
+  synthetic: false
+  extinct: false
+  geochronologically_relevant: true
+
+category: long-lived
+element: Rb
+mass_number: 87
+series: none
+adopted_decay_constant: IUGS2022
+geochronology_systems:
+  - Rb–Sr
+
+decays:
+  - child: Sr87
+    mode: beta_minus
+    stable: true
+    branch:
+      value: 1.0
+      uncertainty: 0.0
+
+decay_constant:
+  IUGS2022:
+    reference: VillaEtAl2022
+    units: s^-1
+    value: 4.427554269934043e-19
+    uncertainty: 1.4259944327729167e-21
+  IUGS1977:
+    reference: SteigerJager1977
+    units: s^-1
+    value: 4.499804654527871e-19
+    uncertainty: 4.4998046545278704e-21
+  NUBASE2020:
+    reference: KondevEtAl2021
+    units: s^-1
+    value: 4.41951264559379e-19
+    uncertainty: 2.6677138705797522e-21
+
+references:
+  VillaEtAl2022:
+    citation: Villa et al. (2022). Pure Appl. Chem., 94(9):1085–1092.
+    doi: 10.1515/pac-2021-1202
+  SteigerJager1977:
+    citation: Steiger & Jäger (1977). Earth Planet. Sci. Lett., 36(3):359–362.
+    doi: 10.1016/0012-821X(77)90060-7
+  VillaEtAl2015:
+    citation: Villa et al. (2015). Geochim. Cosmochim. Acta, 164:382–385.
+    doi: 10.1016/j.gca.2015.05.025
+  KondevEtAl2021:
+    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
+    doi: 10.1088/1674-1137/abddae

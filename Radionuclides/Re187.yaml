@@ -1,0 +1,63 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd 83tqjge4e@mozmail.com
+
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/Radionuclides.schema.json
+
+schema: Radionuclide
+schema_version: 1.0.0
+
+key: Re187
+classification:
+  stable: false
+  primordial: true
+  radiogenic: false
+  cosmogenic: false
+  synthetic: false
+  extinct: false
+  geochronologically_relevant: true
+
+category: long-lived
+element: Re
+mass_number: 187
+series: none
+adopted_decay_constant: SmoliarEtAl1996
+geochronology_systems:
+  - Re–Os
+
+decays:
+  - child: Os187
+    mode: beta_minus
+    stable: true
+    branch:
+      value: 1.0
+      uncertainty: 0.0
+
+decay_constant:
+  SelbyEtAl2007:
+    reference: SelbyEtAl2007
+    units: s^-1
+    value: 5.281883378990884e-19
+    uncertainty: 1.0774180158728703e-21
+  NUBASE2020:
+    reference: KondevEtAl2021
+    units: s^-1
+    value: 5.280035197025719e-19
+    uncertainty: 2.533895636041502e-22
+  SmoliarEtAl1996:
+    reference: SmoliarEtAl1996
+    units: s^-1
+    value: 5.279348277777065e-19
+    uncertainty: 5.279348277777065e-19
+
+references:
+  KondevEtAl2021:
+    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
+    doi: 10.1088/1674-1137/abddae
+  SelbyEtAl2007:
+    citation: Selby et al (2007). Geochim. et Cosmochim. Acta, 71(8):1999–2013.
+    doi: 10.1016/j.gca.2007.01.008
+  SmoliarEtAl1996:
+    citation: Smoliar et al. (1996). Science, 271(5252), 1099–1102.
+    doi: 10.1126/science.271.5252.1099

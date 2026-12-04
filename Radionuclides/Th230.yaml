@@ -1,0 +1,56 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd 83tqjge4e@mozmail.com
+
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/Radionuclides.schema.json
+
+schema: Radionuclide
+schema_version: 1.0.0
+
+key: Th230
+classification:
+  stable: false
+  primordial: false
+  radiogenic: true
+  cosmogenic: false
+  synthetic: false
+  extinct: false
+  geochronologically_relevant: true
+
+category: long-lived
+element: Th
+mass_number: 230
+series: uranium238
+adopted_decay_constant: ChengEtAl2013
+geochronology_systems:
+  - U–Th
+
+decays:
+  - child: Ra226
+    branch:
+      value: 1.0
+      uncertainty: 0.0
+    mode: alpha
+    stable: false
+
+decay_constant:
+  NUBASE2020:
+    reference: KondevEtAl2021
+    units: s^-1
+    value: 2.913127035623493e-13
+    uncertainty: 1.1590691123170396e-15
+  ChengEtAl2013:
+    reference: ChengEtAl2013
+    units: s^-1
+    value: 2.9060354353970436e-16
+    uncertainty: 2.9060354353970436e-16
+
+
+references:
+  KondevEtAl2021:
+    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
+    doi: 10.1088/1674-1137/abddae
+  ChengEtAl2013:
+    citation: Cheng et al. (2013). Earth Planet. Sci. Lett., 371-372:82-91.
+    doi: 10.1016/j.epsl.2013.04.006

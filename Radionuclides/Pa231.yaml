@@ -1,0 +1,55 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd 83tqjge4e@mozmail.com
+
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/Radionuclides.schema.json
+
+schema: Radionuclide
+schema_version: 1.0.0
+
+key: Pa231
+classification:
+  stable: false
+  primordial: false
+  radiogenic: true
+  cosmogenic: false
+  synthetic: false
+  extinct: false
+  geochronologically_relevant: true
+
+category: intermediate
+element: Pa
+mass_number: 231
+series: uranium235
+adopted_decay_constant: JeromeEtAl2020
+geochronology_systems:
+  - U–Pa
+
+decays:
+  - child: Ac227
+    branch:
+      value: 1.0
+      uncertainty: 0.0
+    mode: alpha
+    stable: false
+
+decay_constant:
+  NUBASE2020:
+    reference: KondevEtAl2021
+    units: s^-1
+    value: 6.727405160367882e-13
+    uncertainty: 4.1209219971625615e-15
+  JeromeEtAl2020:
+    reference: JeromeEtAl2020
+    units: s^-1
+    value: 6.743332819923584e-13
+    uncertainty: 5.379446358923378e-15
+
+references:
+  KondevEtAl2021:
+    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
+    doi: 10.1088/1674-1137/abddae
+  JeromeEtAl2020:
+    citation: Jerome et al. (2020). Appl. Radiat. Isot., 155:108837.
+    doi: 10.1016/j.apradiso.2019.108837

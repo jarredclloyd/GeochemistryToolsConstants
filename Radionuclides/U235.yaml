@@ -1,0 +1,73 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd 83tqjge4e@mozmail.com
+# SPDX-License-Identifier: CC-BY-4.0
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/Radionuclides.schema.json
+
+schema: Radionuclide
+schema_version: 1.0.0
+
+key: U235
+classification:
+  stable: false
+  primordial: true
+  radiogenic: false
+  cosmogenic: false
+  synthetic: false
+  extinct: false
+  geochronologically_relevant: true
+
+category: long-lived
+element: U
+mass_number: 235
+series: uranium235
+parent: null
+adopted_decay_constant: IUGS2022
+
+geochronology_systems:
+  - U–Pb
+  - U–Th–Pb
+
+decays:
+  - child: Pb207
+    stable: true
+    mode: alpha
+    branch:
+      value: 1.0
+      uncertainty: 0.0
+
+decay_constant:
+  IUGS2022:
+    reference: VillaEtAl2022
+    value: 3.1208675970652617e-17
+    uncertainty: 8.513754829237015e-20
+    units: s^-1
+  NUBASE2020:
+    reference: KondevEtAl2021
+    value: 3.120025262585389e-17
+    uncertainty: 4.4318540661724274e-20
+    units: s^-1
+  IUGS1977:
+    reference: SteigerJager1977
+    value: 3.120800887402868e-17
+    uncertainty: 4.2567864223394855e-20
+    units: s^-1
+
+references:
+  JaffeyEtAl1971:
+    doi: 10.1103/PhysRevC.4.1889
+    citation: Jaffey et al. (1971). Phys. Rev. C, 4(5):1889–1906
+  SteigerJager1977:
+    doi: 10.1016/0012-821X(77)90060-7
+    citation: Steiger & Jäger (1977). Earth Planet. Sci. Lett., 36(3):359–362
+  SchonEtAl2004:
+    doi: 10.1016/j.apradiso.2003.11.027
+    citation: Schön et al. (2004). Appl. Radiat. Isot., 60(2):263–273
+  VillaEtAl2016:
+    doi: 10.1016/j.gca.2015.10.011
+    citation: Villa et al. (2016). Geochim. Cosmochim. Acta, 172:387–392
+  VillaEtAl2022:
+    doi: 10.1515/pac-2021-1202
+    citation: Villa et al. (2022). Pure Appl. Chem., 94(9):1085–1092
+  KondevEtAl2021:
+    doi: 10.1088/1674-1137/abddae
+    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001

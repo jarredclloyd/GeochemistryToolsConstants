@@ -1,0 +1,65 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd 83tqjge4e@mozmail.com
+
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/Radionuclides.schema.json
+
+schema: Radionuclide
+schema_version: 1.0.0
+
+key: Lu176
+classification:
+  stable: false
+  primordial: true
+  radiogenic: false
+  cosmogenic: false
+  synthetic: false
+  extinct: false
+  geochronologically_relevant: true
+
+category: long-lived
+element: Lu
+mass_number: 176
+series: none
+adopted_decay_constant: SoderlundEtAl2004
+geochronology_systems:
+  - Lu–Hf
+
+decays:
+  - child: Hf176
+    stable: true
+    mode: beta_minus
+    branch:
+      value: 1.0
+      uncertainty: 0.0
+
+decay_constant:
+  NUBASE2020:
+    reference: KondevEtAl2021
+    units: s^-1
+    value: 5.934876478951942e-19
+    uncertainty: 2.7260983556385578e-21
+
+  SoderlundEtAl2004:
+    reference: SoderlundEtAl2004
+    units: s^-1
+    value: 5.916165994879204e-19
+    uncertainty: 2.5350470251223157e-21
+
+  HultEtAl2014:
+    reference: HultEtAl2014
+    units: s^-1
+    value: 5.900281475434803e-19
+    uncertainty: 4.596345737975375e-21
+
+references:
+  KondevEtAl2021:
+    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
+    doi: 10.1088/1674-1137/abddae
+  SoderlundEtAl2004:
+    citation: Söderlund et al. (2004). Earth Planet. Sci. Lett., 219(3), 311–324.
+    doi: 10.1016/S0012-821X(04)00012-3
+  HultEtAl2014:
+    citation: Hult et al. (2014). Appl. Radiat. Isot. 87:112-117
+    doi: 10.1016/j.apradiso.2013.11.071

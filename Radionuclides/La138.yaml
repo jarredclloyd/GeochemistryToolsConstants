@@ -1,0 +1,64 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
+#
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/Radionuclides.schema.json
+
+schema: Radionuclide
+schema_version: 1.0.0
+
+key: La138
+classification:
+  stable: false
+  primordial: true
+  radiogenic: false
+  cosmogenic: false
+  synthetic: false
+  extinct: false
+  geochronologically_relevant: true
+
+category: long-lived
+element: La
+mass_number: 138
+series: none
+adopted_decay_constant: McDonoughEtAl2020
+geochronology_systems:
+  - La–Ce
+  - La–Ba
+
+decays:
+  - child: Ba138
+    stable: true
+    branch:
+      value: 0.655
+      uncertainty: 0.004
+    mode: beta_plus
+  - child: Ce138
+    stable: true
+    branch:
+      value: 0.345
+      uncertainty: 0.004
+    mode: beta_minus
+
+decay_constant:
+  McDonoughEtAl2020:
+    reference: McDonoughEtAl2020
+    units: s^-1
+    value: 2.1326538961248294e-19
+    uncertainty: 4.119539472455094e-21
+
+  NUBASE2020:
+    reference: KondevEtAl2021
+    units: s^-1
+    value: 2.1325221212234115e-19
+    uncertainty: 2.0704098264304966e-21
+
+references:
+  McDonoughEtAl2020:
+    doi: 10.1029/2019GC008865
+    citation: McDonough et al. (2020).  Geochem. Geophys. Geosyst. 21(7):e2019GC008865
+
+  KondevEtAl2021:
+    doi: 10.1088/1674-1137/abddae
+    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001
