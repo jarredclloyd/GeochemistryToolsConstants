@@ -271,7 +271,7 @@
                         "uncertainty": {
                             "type": "number",
                             "exclusiveMinimum": 0
-                        },
+                        }
                     },
                     "additionalProperties": false
                 },
