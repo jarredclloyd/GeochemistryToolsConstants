@@ -40,7 +40,9 @@
                     "enum": [
                         "long-lived",
                         "extinct",
-                        "cosmogenic"
+                        "cosmogenic",
+                        "intermediate",
+                        "short-lived"
                     ]
                 },
                 "element": {
@@ -71,15 +73,12 @@
                     },
                     "uniqueItems": true
                 },
-                "references": {
-                    "type": "object",
-                    "minProperties": 1,
-                    "patternProperties": {
-                        "^[A-Za-z][A-Za-z0-9_]*$": {
-                            "$ref": "#/$defs/reference"
-                        }
-                    },
-                    "additionalProperties": false
+                "decays": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                        "$ref": "#/$defs/decay_channel"
+                    }
                 },
                 "decay_constant": {
                     "type": "object",
@@ -91,12 +90,15 @@
                     },
                     "additionalProperties": false
                 },
-                "decays": {
-                    "type": "array",
-                    "minItems": 1,
-                    "items": {
-                        "$ref": "#/$defs/decay_channel"
-                    }
+                "references": {
+                    "type": "object",
+                    "minProperties": 1,
+                    "patternProperties": {
+                        "^[A-Za-z][A-Za-z0-9_]*$": {
+                            "$ref": "#/$defs/reference"
+                        }
+                    },
+                    "additionalProperties": false
                 }
             },
             "additionalProperties": false
