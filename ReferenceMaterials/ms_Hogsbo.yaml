@@ -1,0 +1,31 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+#
+# SPDX-License-Identifier: MPL-2.0
+refmatID: MsHogsbo
+IGSN:
+name: Högsbo muscovite
+description: Muscovite from the Högsbo pegmatite quarry, Gothenburg, Sweden
+material: mica
+aliases: [Högsbo-Ms, Högsbo, Hogbso, HogsboMs]
+notes: Used as a reference material for Rb-Sr geochronology; isochronous
+references: [HogmalmEtAl2017 doi.org/10.1039/c6ja00362a]
+elemental_concentrations:
+isotopic_abundances:
+isotopic_ratios:
+  Sr87Sr86i:
+    isotope1: Sr87
+    isotope2: Sr86
+    value: 0.72000
+    uncertainty: 0.00010
+    ratio_type: atomic
+  Sr86Sr87i:
+    isotope1: Sr86
+    isotope2: Sr87
+    value: 1.38889
+    uncertainty: 0.00019
+    ratio_type: atomic
+age_data:
+  RbSr:
+    value: 1029
+    uncertainty: 1.7
+    units: Ma

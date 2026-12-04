@@ -1,0 +1,35 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+#
+# SPDX-License-Identifier: MPL-2.0
+refmatID: BtEntireCreek
+IGSN:
+name: Entire Creek biotite
+description: Biotite from deformed pegmatite close to Entire Creek in the ruby mine area of the Harts Range Australia.
+material: mica
+aliases: [Entire Creek, EntireCreek, EntireCreekBt, ECBt]
+notes: Used as an accuracy check reference material for Rb-Sr geochronology; isochronous; age from Mortimer et al. (1987) recalculated using the decay constant of Villa et al. (2015) doi.org/10.1016/j.gca.2015.05.025; initial Sr from whole rock TIMS data of Mortimer et al. (1987)
+references:
+  [
+    MortimerEtAl1987 doi.org/10.1016/0024-4937(87)90029-6,
+    GlorieEtAl2024 doi.org/10.5194/gchron-6-21-2024,
+  ]
+elemental_concentrations:
+isotopic_abundances:
+isotopic_ratios:
+  Sr87Sr86i:
+    isotope1: Sr87
+    isotope2: Sr86
+    value: 0.7328
+    uncertainty: 0.0033
+    ratio_type: atomic
+  Sr86Sr87i:
+    isotope1: Sr86
+    isotope2: Sr87
+    value: 1.3646
+    uncertainty: 0.0061
+    ratio_type: atomic
+age_data:
+  RbSr:
+    value: 312.1
+    uncertainty: 1.8
+    units: Ma

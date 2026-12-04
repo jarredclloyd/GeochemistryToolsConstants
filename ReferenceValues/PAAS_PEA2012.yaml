@@ -1,0 +1,72 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+#
+# SPDX-License-Identifier: MPL-2.0
+refvalID: PAAS_PEA2012
+name: Post Archean Australian Shale
+class: Shale
+reference: Pourmand, A, Dauphas, N, & Ireland, TJ (2012) 'A novel extraction chromatography and MC-ICP-MS technique for rapid analysis of REE, Sc and Y":" Revising CI-chondrite and Post-Archean Australian Shale (PAAS) abundances', *Chemical Geology*, 291, pp":"38–54, https://doi.org/10.1016/j.chemgeo.2011.08.011
+elemental_concentrations:
+  Lu:
+    value: 0.4386
+    uncertainty: 0.082
+    units: μg/g
+  Yb:
+    value: 3.012
+    uncertainty: 0.5821
+    units: μg/g
+  Tm:
+    value: 0.451
+    uncertainty: 0.0894
+    units: μg/g
+  Er:
+    value: 3.075
+    uncertainty: 0.6184
+    units: μg/g
+  Ho:
+    value: 1.053
+    uncertainty: 0.2165
+    units: μg/g
+  Dy:
+    value: 5.325
+    uncertainty: 1.1156
+    units: μg/g
+  Tb:
+    value: 0.8914
+    uncertainty: 0.1884
+    units: μg/g
+  Gd:
+    value: 6.043
+    uncertainty: 1.304
+    units: μg/g
+  Eu:
+    value: 1.215
+    uncertainty: 0.2819
+    units: μg/g
+  Sm:
+    value: 6.884
+    uncertainty: 1.4121
+    units: μg/g
+  Nd:
+    value: 37.32
+    uncertainty: 7.0715
+    units: μg/g
+  Pr:
+    value: 10.15
+    uncertainty: 1.8385
+    units: μg/g
+  Ce:
+    value: 88.25
+    uncertainty: 15.7763
+    units: μg/g
+  La:
+    value: 44.56
+    uncertainty: 7.6188
+    units: μg/g
+  Y:
+    value: 27.31
+    uncertainty: 5.3647
+    units: μg/g
+  Sc:
+    value: 15.89
+    uncertainty: 2.2587
+    units: μg/g

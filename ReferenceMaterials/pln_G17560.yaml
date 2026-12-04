@@ -1,0 +1,101 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+#
+# SPDX-License-Identifier: MPL-2.0
+refmatID: PlnG17560
+IGSN:
+name: G17560
+description: High rubidium mica (polylithionite) from Itinga, Minas Gerais, Brazil. From Lithium-pegmatite, sample provided by the South Australian Museum.
+material: mica
+aliases: [G17560STD, G17560, STDG17560, G17560lep]
+notes:
+references:
+elemental_concentrations:
+  Li:
+    value: 23332.532
+    uncertainty: 151.96
+    units: μg/g
+  Be:
+    value: 27.2
+    uncertainty: 0.515
+    units: μg/g
+  B:
+    value: 126.7
+    uncertainty: 8.75
+    units: μg/g
+  Na:
+    value: 2601.10
+    uncertainty: 51.72
+    units: μg/g
+  Al:
+    value: 143463.992
+    uncertainty: 346.1465
+    units: μg/g
+  Si:
+    value: 229556.79
+    uncertainty: 431.88
+    units: μg/g
+  P:
+    value: 110.15
+    uncertainty: 1.085
+    units: μg/g
+  K:
+    value: 82117.04 # LAICPMS:83055.691
+    uncertainty: 279.8665 # LAICPMS:814.103
+    units: μg/g
+  Ti:
+    value: 42.0
+    uncertainty: 0.66
+    units: μg/g
+  Mn:
+    value: 2081.378
+    uncertainty: 21.108
+    units: μg/g
+  Rb:
+    value: 16211.09 # EPMA:16187.94
+    uncertainty: 14.7986 # EPMA:231.42
+    units: μg/g
+  Sr:
+    value: 31.12
+    uncertainty: 0.043
+    units: μg/g
+  Cs:
+    value: 2349.38
+    uncertainty: 100.92
+    units: μg/g
+  Ta:
+    value: 124.48
+    uncertainty: 4.565
+    units: μg/g
+  W:
+    value: 101.3
+    uncertainty: 7.1
+    units: μg/g
+  F:
+    value: 65592.79
+    uncertainty: 470.5757
+    units: μg/g
+isotopic_abundances:
+  Sr88:
+    value: 0.00995
+    uncertainty: 0.00032
+  Sr87:
+    value: 0.98879
+    uncertainty: 0.00036
+  Sr86:
+    value: 0.001188
+    uncertainty: 4.5e-5
+  Sr84:
+    value: 6.75e-5
+    uncertainty: 3.2e-6
+isotopic_ratios:
+  Rb87Sr87:
+    isotope1: Rb87
+    isotope2: Sr87
+    value: 145.07
+    uncertainty: 0.1736 # 2.142 - including all known systematic sources of uncertainty
+    ratio_type: atomic
+age_data:
+  RbSr:
+    value: 491.66
+    uncertainty: 0.586 # 7.405 - including all known systematic sources of uncertainty
+    units: Ma
