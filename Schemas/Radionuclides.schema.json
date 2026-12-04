@@ -156,27 +156,6 @@
             },
             "additionalProperties": false
         },
-        "uncertainty": {
-            "type": "object",
-            "required": [
-                "value"
-            ],
-            "properties": {
-                "value": {
-                    "type": "number",
-                    "minimum": 0
-                },
-                "coverage_factor": {
-                    "type": [
-                        "number",
-                        "null"
-                    ],
-                    "exclusiveMinimum": 0,
-                    "description": "k value. 1 for 1σ, 2 for 2σ/95% CI. null if unknown."
-                }
-            },
-            "additionalProperties": false
-        },
         "reference": {
             "type": "object",
             "required": [
@@ -231,7 +210,8 @@
                     "exclusiveMinimum": 0
                 },
                 "uncertainty": {
-                    "$ref": "#/$defs/uncertainty"
+                    "type": "number",
+                    "exclusiveMinimum": 0
                 },
                 "units": {
                     "type": "string",
@@ -289,8 +269,9 @@
                             "maximum": 1
                         },
                         "uncertainty": {
-                            "$ref": "#/$defs/uncertainty"
-                        }
+                            "type": "number",
+                            "exclusiveMinimum": 0
+                        },
                     },
                     "additionalProperties": false
                 },
