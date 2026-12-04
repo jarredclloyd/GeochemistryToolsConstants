@@ -207,11 +207,11 @@
                 },
                 "value": {
                     "type": "number",
-                    "exclusiveMinimum": 0
+                    "inclusiveMinimum": 0
                 },
                 "uncertainty": {
                     "type": "number",
-                    "exclusiveMinimum": 0
+                    "inclusiveMinimum": 0
                 },
                 "units": {
                     "type": "string",
@@ -270,7 +270,7 @@
                         },
                         "uncertainty": {
                             "type": "number",
-                            "exclusiveMinimum": 0
+                            "inclusiveMinimum": 0
                         }
                     },
                     "additionalProperties": false
