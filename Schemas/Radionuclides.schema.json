@@ -5,7 +5,8 @@
     "type": "object",
     "required": [
         "schema",
-        "schema_version"
+        "schema_version",
+        "definition"
     ],
     "properties": {
         "schema": {
@@ -25,6 +26,7 @@
         "radionuclide": {
             "type": "object",
             "required": [
+                "key",
                 "category",
                 "element",
                 "mass_number",
@@ -35,6 +37,10 @@
                 "decays"
             ],
             "properties": {
+                "key": {
+                    "type": "string",
+                    "pattern": "^[A-Z][a-z]{0,1}[0-9]{$"
+                },
                 "category": {
                     "type": "string",
                     "enum": [
