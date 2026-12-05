@@ -128,8 +128,7 @@
                 "radiogenic",
                 "cosmogenic",
                 "synthetic",
-                "extinct",
-                "geochronologically_relevant"
+                "extinct"
             ],
             "properties": {
                 "stable": {
@@ -149,9 +148,6 @@
                 },
                 "extinct": {
                     "type": "boolean"
-                },
-                "geochronologically_relevant": {
-                    "type": "boolean"
                 }
             },
             "additionalProperties": false
@@ -165,23 +161,9 @@
                 "doi": {
                     "type": "string"
                 },
-                "url": {
-                    "type": "string",
-                    "format": "uri"
-                },
                 "citation": {
                     "type": "string",
                     "minLength": 1
-                },
-                "authors": {
-                    "type": "array",
-                    "items": {
-                        "type": "string"
-                    }
-                },
-                "year": {
-                    "type": "integer",
-                    "minimum": 1000
                 },
                 "notes": {
                     "type": "array",
