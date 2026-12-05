@@ -8,7 +8,6 @@
 schema: Radionuclide
 schema_version: 1.0.0
 
-
 key: K40
 classification:
   stable: false
@@ -17,7 +16,6 @@ classification:
   cosmogenic: false
   synthetic: false
   extinct: false
-
 
 category: long-lived
 element: K

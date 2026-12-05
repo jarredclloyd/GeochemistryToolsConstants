@@ -17,7 +17,6 @@ classification:
   synthetic: false
   extinct: false
 
-
 category: long-lived
 element: Th
 mass_number: 230
@@ -45,7 +44,6 @@ decay_constant:
     units: s^-1
     value: 2.9060354353970436e-16
     uncertainty: 2.9060354353970436e-16
-
 
 references:
   KondevEtAl2021:
