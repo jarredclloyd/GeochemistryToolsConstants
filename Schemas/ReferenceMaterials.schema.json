@@ -1,0 +1,404 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemistryReferenceMaterials.schema.json",
+    "title": "Geochemistry Reference Materials Schema",
+    "description": "Machine-readable definitions for physical geochemical reference materials (e.g., NIST glasses, mineral separates, pressed powders) used for calibration and accuracy monitoring.",
+    "type": "object",
+    "required": [
+        "schema",
+        "schema_version",
+        "id",
+        "name",
+        "description",
+        "material",
+        "references"
+    ],
+    "properties": {
+        "schema": {
+            "const": "GeochemistryReferenceMaterial"
+        },
+        "schema_version": {
+            "type": "string",
+            "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "id": {
+            "type": "string",
+            "pattern": "^([a-z]*)_([A-Za-z0-9]*)$",
+            "description": "Canonical identifier for the reference material, safe for Julia Symbols. Convention: lowercase material prefix followed by and underscore and name (e.g., g_NISTSRM610, bt_EntireCreek)."
+        },
+        "IGSN": {
+            "type": [
+                "string",
+                "null"
+            ],
+            "description": "International Geo Sample Number, if assigned."
+        },
+        "name": {
+            "type": "string",
+            "minLength": 1
+        },
+        "description": {
+            "type": "string"
+        },
+        "material": {
+            "type": "string",
+            "description": "Physical matrix type (e.g., glass, mica, zircon, pressed pellet, solution)."
+        },
+        "aliases": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "notes": {
+            "type": [
+                "array",
+                "string",
+                "null"
+            ],
+            "items": {
+                "type": "string"
+            }
+        },
+        "references": {
+            "type": "object",
+            "minProperties": 1,
+            "patternProperties": {
+                "^[A-Za-z][A-Za-z0-9_]*$": {
+                    "$ref": "#/$defs/reference"
+                }
+            }
+        },
+        "elemental_concentrations": {
+            "type": "object",
+            "patternProperties": {
+                "^[A-Z][a-z]?$": {
+                    "$ref": "#/$defs/elemental_concentration"
+                }
+            },
+            "additionalProperties": false
+        },
+        "isotopic_abundances": {
+            "type": "object",
+            "patternProperties": {
+                "^[A-Z][a-z]?[0-9]+$": {
+                    "$ref": "#/$defs/isotopic_abundance"
+                }
+            },
+            "additionalProperties": false
+        },
+        "isotopic_ratios": {
+            "type": "object",
+            "patternProperties": {
+                "^[A-Za-z0-9]+$": {
+                    "$ref": "#/$defs/isotopic_ratio"
+                }
+            },
+            "additionalProperties": false
+        },
+        "age_data": {
+            "type": "object",
+            "patternProperties": {
+                "^[A-Za-z0-9_]+$": {
+                    "$ref": "#/$defs/age_measurement"
+                }
+            },
+            "additionalProperties": false
+        }
+    },
+    "additionalProperties": false,
+    "$defs": {
+        "reference": {
+            "type": "object",
+            "required": [
+                "id",
+                "type",
+                "title"
+            ],
+            "properties": {
+                "id": {
+                    "type": "string",
+                    "description": "Unique identifier for the reference."
+                },
+                "type": {
+                    "type": "string",
+                    "description": "CSL item type, e.g., 'article-journal', 'chapter'."
+                },
+                "title": {
+                    "type": "string"
+                },
+                "author": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "required": [
+                            "family"
+                        ],
+                        "properties": {
+                            "family": {
+                                "type": "string"
+                            },
+                            "given": {
+                                "type": "string"
+                            },
+                            "dropping-particle": {
+                                "type": "string"
+                            }
+                        },
+                        "additionalProperties": false
+                    }
+                },
+                "editor": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "required": [
+                            "family"
+                        ],
+                        "properties": {
+                            "family": {
+                                "type": "string"
+                            },
+                            "given": {
+                                "type": "string"
+                            }
+                        },
+                        "additionalProperties": false
+                    }
+                },
+                "citation-key": {
+                    "type": "string"
+                },
+                "container-title": {
+                    "type": "string"
+                },
+                "container-title-short": {
+                    "type": "string"
+                },
+                "volume": {
+                    "type": [
+                        "string",
+                        "integer"
+                    ]
+                },
+                "issue": {
+                    "type": [
+                        "string",
+                        "integer"
+                    ]
+                },
+                "page": {
+                    "type": "string"
+                },
+                "issued": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "required": [
+                            "year"
+                        ],
+                        "properties": {
+                            "year": {
+                                "type": "integer"
+                            },
+                            "month": {
+                                "type": "integer"
+                            },
+                            "day": {
+                                "type": "integer"
+                            }
+                        },
+                        "additionalProperties": false
+                    }
+                },
+                "accessed": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "required": [
+                            "year"
+                        ],
+                        "properties": {
+                            "year": {
+                                "type": "integer"
+                            },
+                            "month": {
+                                "type": "integer"
+                            },
+                            "day": {
+                                "type": "integer"
+                            }
+                        },
+                        "additionalProperties": false
+                    }
+                },
+                "DOI": {
+                    "type": "string"
+                },
+                "URL": {
+                    "type": "string"
+                },
+                "publisher": {
+                    "type": "string"
+                },
+                "publisher-place": {
+                    "type": "string"
+                },
+                "edition": {
+                    "type": [
+                        "string",
+                        "integer"
+                    ]
+                },
+                "ISBN": {
+                    "type": "string"
+                },
+                "ISSN": {
+                    "type": "string"
+                },
+                "language": {
+                    "type": "string"
+                },
+                "note": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
+                }
+            },
+            "additionalProperties": true
+        },
+        "unit": {
+            "type": "object",
+            "required": [
+                "unitful"
+            ],
+            "properties": {
+                "unitful": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Unitful.jl compatible string, e.g., 'μg/g', 'Maʸʳ'."
+                },
+                "machine": {
+                    "type": "string",
+                    "description": "Standard machine-readable string for APIs/non-Julia systems, e.g., 'ug/g', 'Ma'."
+                }
+            }
+        },
+        "quantity": {
+            "type": "object",
+            "required": [
+                "value",
+                "uncertainty"
+            ],
+            "properties": {
+                "value": {
+                    "type": "number"
+                },
+                "uncertainty": {
+                    "type": "number",
+                    "minimum": 0,
+                    "description": "Absolute uncertainty. Coverage factor (k) = 1."
+                },
+                "units": {
+                    "$ref": "#/$defs/unit"
+                },
+                "notes": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "elemental_concentration": {
+            "allOf": [
+                {
+                    "$ref": "#/$defs/quantity"
+                }
+            ],
+            "required": [
+                "units"
+            ]
+        },
+        "isotopic_abundance": {
+            "allOf": [
+                {
+                    "$ref": "#/$defs/quantity"
+                }
+            ],
+            "required": [
+                "abundance_type"
+            ],
+            "properties": {
+                "abundance_type": {
+                    "type": "string",
+                    "enum": [
+                        "atomic",
+                        "mass",
+                        "percent"
+                    ]
+                }
+            },
+            "not": {
+                "required": [
+                    "units"
+                ]
+            }
+        },
+        "isotopic_ratio": {
+            "type": "object",
+            "required": [
+                "isotope1",
+                "isotope2",
+                "value",
+                "uncertainty",
+                "ratio_type"
+            ],
+            "properties": {
+                "isotope1": {
+                    "type": "string",
+                    "pattern": "^[A-Z][a-z]?[0-9]+$"
+                },
+                "isotope2": {
+                    "type": "string",
+                    "pattern": "^[A-Z][a-z]?[0-9]+$"
+                },
+                "value": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "description": "Ratio value. Must be strictly greater than 0."
+                },
+                "uncertainty": {
+                    "type": "number",
+                    "minimum": 0,
+                    "description": "Absolute uncertainty. Coverage factor (k) = 1."
+                },
+                "ratio_type": {
+                    "type": "string",
+                    "enum": [
+                        "atomic",
+                        "mass"
+                    ]
+                },
+                "notes": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            },
+            "additionalProperties": false
+        },
+        "age_measurement": {
+            "allOf": [
+                {
+                    "$ref": "#/$defs/quantity"
+                }
+            ],
+            "required": [
+                "units"
+            ]
+        }
+    }
+}
