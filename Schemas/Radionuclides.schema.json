@@ -239,7 +239,7 @@
                 "unit_unitful": {
                     "type": "string",
                     "minLength": 1,
-                    "description": "Unitful.jl compatible string, e.g., 's^-1', 'μg/g', 'Mannum'."
+                    "description": "Unitful.jl compatible string, e.g., 's^-1', 'μg/g', 'Ma'."
                 },
                 "unit_machine": {
                     "type": "string",
