@@ -125,7 +125,6 @@
         "traits": {
             "type": "object",
             "required": [
-                "stable",
                 "primordial",
                 "radiogenic",
                 "cosmogenic",
@@ -133,9 +132,6 @@
                 "extinct"
             ],
             "properties": {
-                "stable": {
-                    "type": "boolean"
-                },
                 "primordial": {
                     "type": "boolean"
                 },
@@ -214,7 +210,7 @@
                 "page": {
                     "type": "string"
                 },
-                "DOI": {
+                "doi": {
                     "type": "string"
                 },
                 "URL": {
@@ -236,12 +232,12 @@
                 "unitful"
             ],
             "properties": {
-                "unit_unitful": {
+                "unitful": {
                     "type": "string",
                     "minLength": 1,
                     "description": "Unitful.jl compatible string, e.g., 's^-1', 'μg/g', 'Ma'."
                 },
-                "unit_machine": {
+                "machine": {
                     "type": "string",
                     "description": "Standard machine-readable string for APIs/non-Julia systems, e.g., 's-1', 'ug/g', 'Ma'."
                 }
@@ -272,8 +268,7 @@
                         "type": "string"
                     }
                 }
-            },
-            "unevaluatedProperties": false
+            }
         },
         "decay_constant": {
             "allOf": [
@@ -306,8 +301,7 @@
                         }
                     }
                 }
-            },
-            "unevaluatedProperties": false
+            }
         },
         "decay_channel": {
             "type": "object",
