@@ -9,22 +9,21 @@ schema: Radionuclide
 schema_version: 1.0.0
 
 key: K40
-classification:
-  stable: false
+traits:
   primordial: true
   radiogenic: false
   cosmogenic: false
   synthetic: false
   extinct: false
 
-category: long-lived
+longevity: long-lived
 element: K
 mass_number: 40
-series: none
+decay_chain: none
 adopted_decay_constant: CarterEtAl2025
 geochronology_systems:
-  - K–Ca
-  - K–Ar
+  - K-Ca
+  - K-Ar
 
 decays:
   - child: Ca40
@@ -43,60 +42,464 @@ decays:
 decay_constant:
   NUBASE2020:
     reference: KondevEtAl2021
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 1.7600142506891937e-17
     uncertainty: 4.230803487233639e-20
   NaumenkoDezesEtAl2018:
     reference: NaumenkoDezesEtAl2018
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 1.740030095634686e-17
     uncertainty: 2.2182135620912292e-20
   CarterEtAl2025:
     reference: CarterEtAl2025
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 1.7442138242489144e-17
     uncertainty: 1.7219412275335298e-20
   RenneEtAl2010:
     reference: RenneEtAl2010
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 1.752547157877915e-17
     uncertainty: 8.552914541557849e-20
   IUGS1977:
     reference: SteigerJager1977
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 1.7564707075316247e-17
     uncertainty: 3.1688087814028946e-20
   KossertEtAl2022:
     reference: KossertEtAl2022
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 1.744212981961551e-17
     uncertainty: 3.4223865784645814e-20
 
 references:
-  KondevEtAl2021:
-    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
-    doi: 10.1088/1674-1137/abddae
-  StukelEtAl2023:
-    citation: Stukel et al. (2023). Phys. Rev. Lett., 131(5):52503.
-    doi: 10.1103/PhysRevLett.131.052503
-  NaumenkoDezesEtAl2018:
-    citation: Naumenko-Dèzes et al. (2018). Geochim. Cosmochim. Acta, 220:235–247.
-    doi: 10.1016/j.gca.2017.09.041
+  BeckinsaleGale1969:
+    id: BeckinsaleGale1969
+    author:
+      - family: Beckinsale
+        given: R. D.
+      - family: Gale
+        given: N. H.
+    citation-key: BeckinsaleGale1969
+    container-title: Earth and Planetary Science Letters
+    container-title-short: Earth Planet. Sci. Lett.
+    DOI: 10.1016/0012-821X(69)90170-8
+    ISSN: 0012-821X
+    issue: "4"
+    issued:
+      - year: 1969
+        month: 7
+        day: 1
+    language: en
+    note:
+    page: 289–294
+    source: ScienceDirect
+    title: A reappraisal of the decay constants and branching ratio of 40K
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/0012821X69901708
+    volume: "6"
+
+  CarterEtAl2025a:
+    id: CarterEtAl2025a
+    author:
+      - family: Carter
+        given: Jack N.
+      - family: Hasler
+        given: Caroline E. J.
+      - family: Fuentes
+        given: Anthony J.
+      - family: Tholt
+        given: Andrew J.
+      - family: Morgan
+        given: Leah E.
+      - family: Renne
+        given: Paul R.
+    citation-key: CarterEtAl2025a
+    container-title: Geochimica et Cosmochimica Acta
+    container-title-short: Geochim. Cosmochim. Acta
+    DOI: 10.1016/j.gca.2025.03.024
+    ISSN: 0016-7037
+    issued:
+      - year: 2025
+        month: 5
+        day: 15
+    language: en
+    note:
+    page: 149–163
+    source: ScienceDirect
+    title: Bayesian calibration of the 40K decay scheme with implications for 40K-based geochronology
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S0016703725001620
+    volume: "397"
+
   HariaszEtAl2023:
-    citation: Hariasz et al. (2023). Phys. Rev. C, 108(1):14327.
-    doi: 10.1103/PhysRevC.108.014327
-  CarterEtAl2025:
-    citation: Carter et al. (2025). Geochim. Cosmochim. Acta, 397:149–163.
-    doi: 10.1016/j.gca.2025.03.024
-  RenneEtAl2010:
-    citation: Renne et al. (2010). Geochim. Cosmochim. Acta, 74(18):5349–5367.
-    doi: 10.1016/j.gca.2010.06.017
-  SteigerJager1977:
-    citation: Steiger & Jäger (1977). Earth Planet. Sci. Lett., 36(3):359–362.
-    doi: 10.1016/0012-821X(77)90060-7
-  BeckinsaleEtAl1969:
-    citation: Beckinsale et al. (1969). Earth Planet. Sci. Lett., 6(4):289–294.
-    doi: 10.1016/0012-821X(69)90170-8
+    id: HariaszEtAl2023
+    author:
+      - family: Hariasz
+        given: L.
+      - family: Stukel
+        given: M.
+      - family: Di Stefano
+        given: P. C. F.
+      - family: Rasco
+        given: B. C.
+      - family: Rykaczewski
+        given: K. P.
+      - family: Brewer
+        given: N. T.
+      - family: Stracener
+        given: D. W.
+      - family: Liu
+        given: Y.
+      - family: Gai
+        given: Z.
+      - family: Rouleau
+        given: C.
+      - family: Carter
+        given: J.
+      - family: Kostensalo
+        given: J.
+      - family: Suhonen
+        given: J.
+      - family: Davis
+        given: H.
+      - family: Lukosi
+        given: E. D.
+      - family: Goetz
+        given: K. C.
+      - family: Grzywacz
+        given: R. K.
+      - family: Mancuso
+        given: M.
+      - family: Petricca
+        given: F.
+      - family: Fijałkowska
+        given: A.
+      - family: Wolińska-Cichocka
+        given: M.
+      - family: Ninkovic
+        given: J.
+      - family: Lechner
+        given: P.
+      - family: Ickert
+        given: R. B.
+      - family: Morgan
+        given: L. E.
+      - family: Renne
+        given: P. R.
+      - family: Yavin
+        given: I.
+    citation-key: HariaszEtAl2023
+    container-title: Physical Review C
+    container-title-short: Phys. Rev. C
+    DOI: 10.1103/PhysRevC.108.014327
+    issue: "1"
+    issued:
+      - year: 2023
+        month: 7
+        day: 31
+    language: en
+    note:
+    page: "14327"
+    publisher: American Physical Society
+    source: APS
+    title: Evidence for ground-state electron capture of ^40^K
+    type: article-journal
+    URL: https://link.aps.org/doi/10.1103/PhysRevC.108.014327
+    volume: "108"
+
   KossertEtAl2022:
-    citation: Kossert et al. (2022). Appl. Radiat. Isot., 188:110362.
-    doi: 10.1016/j.apradiso.2022.110362
+    id: KossertEtAl2022
+    author:
+      - family: Kossert
+        given: Karsten
+      - family: Amelin
+        given: Yuri
+      - family: Arnold
+        given: Dirk
+      - family: Merle
+        given: Renaud
+      - family: Mougeot
+        given: Xavier
+      - family: Schmiedel
+        given: Michael
+      - family: Zapata-García
+        given: Daniel
+    citation-key: KossertEtAl2022
+    container-title: Applied Radiation and Isotopes
+    container-title-short: Appl. Radiat. Isot.
+    DOI: 10.1016/j.apradiso.2022.110362
+    ISSN: 0969-8043
+    issued:
+      - year: 2022
+        month: 10
+    language: en
+    note:
+    page: "110362"
+    source: ScienceDirect
+    title: Activity standardization of two enriched 40K solutions for the determination of decay scheme parameters and the half-life
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S0969804322002512
+    volume: "188"
+
+  DezesEtAl2018a:
+    id: Naumenko-DezesEtAl2018a
+    author:
+      - family: Naumenko-Dèzes
+        given: Maria O.
+      - family: Nägler
+        given: Thomas F.
+      - family: Mezger
+        given: Klaus
+      - family: Villa
+        given: Igor M.
+    citation-key: Naumenko-DezesEtAl2018a
+    container-title: Geochimica et Cosmochimica Acta
+    container-title-short: Geochim. Cosmochim. Acta
+    DOI: 10.1016/j.gca.2017.09.041
+    ISSN: 0016-7037
+    issued:
+      - year: 2018
+        month: 1
+        day: 1
+    language: en
+    note:
+    page: 235–247
+    source: ScienceDirect
+    title: Constraining the 40K decay constant with 87Rb-87Sr – 40K-40Ca chronometer intercomparison
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S0016703717306300
+    volume: "220"
+
+  NaumenkoEtAl2013:
+    id: NaumenkoEtAl2013
+    author:
+      - family: Naumenko
+        given: Maria O.
+      - family: Mezger
+        given: Klaus
+      - family: Nägler
+        given: Thomas F.
+      - family: Villa
+        given: Igor M.
+    citation-key: NaumenkoEtAl2013
+    container-title: Geochimica et Cosmochimica Acta
+    container-title-short: Geochim. Cosmochim. Acta
+    DOI: 10.1016/j.gca.2013.08.019
+    ISSN: 0016-7037
+    issued:
+      - year: 2013
+        month: 12
+        day: 1
+    language: en
+    note:
+    page: 353–362
+    source: ScienceDirect
+    title: High precision determination of the terrestrial 40K abundance
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S0016703713004638
+    volume: "122"
+
+  RenneEtAl2010:
+    id: RenneEtAl2010
+    author:
+      - family: Renne
+        given: Paul R.
+      - family: Mundil
+        given: Roland
+      - family: Balco
+        given: Greg
+      - family: Min
+        given: Kyoungwon
+      - family: Ludwig
+        given: Kenneth R.
+    citation-key: RenneEtAl2010
+    container-title: Geochimica et Cosmochimica Acta
+    container-title-short: Geochim. Cosmochim. Acta
+    DOI: 10.1016/j.gca.2010.06.017
+    ISSN: 0016-7037
+    issue: "18"
+    issued:
+      - year: 2010
+        month: 9
+    language: en
+    note:
+    page: 5349–5367
+    source: ScienceDirect
+    title: Joint determination of 40K decay constants and 40Ar∗/40K for the Fish Canyon sanidine standard, and improved accuracy for 40Ar/39Ar geochronology
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S0016703710003571
+    volume: "74"
+
+  RenneEtAl2011:
+    id: RenneEtAl2011
+    author:
+      - family: Renne
+        given: Paul R.
+      - family: Balco
+        given: Greg
+      - family: Ludwig
+        given: Kenneth R.
+      - family: Mundil
+        given: Roland
+      - family: Min
+        given: Kyoungwon
+    citation-key: RenneEtAl2011
+    container-title: Geochimica et Cosmochimica Acta
+    container-title-short: Geochim. Cosmochim. Acta
+    DOI: 10.1016/j.gca.2011.06.021
+    ISSN: 0016-7037
+    issue: "17"
+    issued:
+      - year: 2011
+        month: 9
+        day: 1
+    language: en
+    note:
+    page: 5097–5100
+    source: ScienceDirect
+    title: Response to the comment by W.H. Schwarz et al. on “Joint determination of 40K decay constants and 40Ar∗/40K for the Fish Canyon sanidine standard, and improved accuracy for 40Ar/39Ar geochronology” by P.R. Renne et al. (2010)
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S0016703711003498
+    volume: "75"
+
+  SchwarzEtAl2011:
+    id: SchwarzEtAl2011
+    author:
+      - family: Schwarz
+        given: Winfried H.
+      - family: Kossert
+        given: Karsten
+      - family: Trieloff
+        given: Mario
+      - family: Hopp
+        given: Jens
+    citation-key: SchwarzEtAl2011
+    container-title: Geochimica et Cosmochimica Acta
+    container-title-short: Geochim. Cosmochim. Acta
+    DOI: 10.1016/j.gca.2011.06.022
+    ISSN: 0016-7037
+    issue: "17"
+    issued:
+      - year: 2011
+        month: 9
+        day: 1
+    language: en
+    note:
+    page: 5094–5096
+    source: ScienceDirect
+    title: Comment on the “Joint determination of 40K decay constants and 40Ar∗/40K for the Fish Canyon sanidine standard, and improved accuracy for 40Ar/39Ar geochronology” by Paul R. Renne et al. (2010)
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S0016703711003504
+    volume: "75"
+
+  SteigerJager1977:
+    id: SteigerJager1977
+    author:
+      - family: Steiger
+        given: R. H.
+      - family: Jäger
+        given: E.
+    citation-key: SteigerJager1977
+    container-title: Earth and Planetary Science Letters
+    container-title-short: Earth Planet. Sci. Lett.
+    DOI: 10.1016/0012-821X(77)90060-7
+    ISSN: 0012-821X
+    issue: "3"
+    issued:
+      - year: 1977
+        month: 10
+        day: 1
+    language: es
+    note:
+    page: 359–362
+    title: "Subcommission on geochronology: Convention on the use of decay constants in geo- and cosmochronology"
+    type: article-journal
+    volume: "36"
+
+  StukelEtAl2023:
+    id: StukelEtAl2023
+    author:
+      - family: Stukel
+        given: M.
+      - family: Hariasz
+        given: L.
+      - family: Di Stefano
+        given: P. C. F.
+      - family: Rasco
+        given: B. C.
+      - family: Rykaczewski
+        given: K. P.
+      - family: Brewer
+        given: N. T.
+      - family: Stracener
+        given: D. W.
+      - family: Liu
+        given: Y.
+      - family: Gai
+        given: Z.
+      - family: Rouleau
+        given: C.
+      - family: Carter
+        given: J.
+      - family: Kostensalo
+        given: J.
+      - family: Suhonen
+        given: J.
+      - family: Davis
+        given: H.
+      - family: Lukosi
+        given: E. D.
+      - family: Goetz
+        given: K. C.
+      - family: Grzywacz
+        given: R. K.
+      - family: Mancuso
+        given: M.
+      - family: Petricca
+        given: F.
+      - family: Fijałkowska
+        given: A.
+      - family: Wolińska-Cichocka
+        given: M.
+      - family: Ninkovic
+        given: J.
+      - family: Lechner
+        given: P.
+      - family: Ickert
+        given: R. B.
+      - family: Morgan
+        given: L. E.
+      - family: Renne
+        given: P. R.
+      - family: Yavin
+        given: I.
+    citation-key: StukelEtAl2023
+    container-title: Physical Review Letters
+    container-title-short: Phys. Rev. Lett.
+    DOI: 10.1103/PhysRevLett.131.052503
+    issue: "5"
+    issued:
+      - year: 2023
+        month: 7
+        day: 31
+    language: en
+    note:
+    page: "52503"
+    publisher: American Physical Society
+    source: APS
+    title: Rare ^40^K Decay with Implications for Fundamental Physics and Geochronology
+    type: article-journal
+    URL: https://link.aps.org/doi/10.1103/PhysRevLett.131.052503
+    volume: "131"

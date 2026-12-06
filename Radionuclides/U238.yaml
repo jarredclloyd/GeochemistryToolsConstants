@@ -1,4 +1,4 @@
-– SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
 # SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
 #
 # SPDX-License-Identifier: CC-BY-4.0
@@ -9,22 +9,21 @@ schema: Radionuclide
 schema_version: 1.0.0
 
 key: U238
-classification:
-  stable: false
+traits:
   primordial: true
   radiogenic: false
   cosmogenic: false
   synthetic: false
   extinct: false
 
-category: long-lived
+longevity: long-lived
 element: U
 mass_number: 238
-series: uranium238
+decay_chain: uranium238
 adopted_decay_constant: IUGS2022
 geochronology_systems:
-  - U–Pb
-  - U–Th–Pb
+  - U-Pb
+  - U-Th-Pb
 
 decays:
   - child: Pb206
@@ -39,7 +38,9 @@ decay_constant:
     reference: VillaEtAl2022
     value: 4.915629820206819e-18
     uncertainty: 1.0561073847768829e-20
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     notes:
       - This value is the IUGS 2022 recommended decay constant for U-238, based on a comprehensive review of available data.
 
@@ -47,35 +48,243 @@ decay_constant:
     reference: KondevEtAl2021
     value: 4.921572450952529e-18
     uncertainty: 3.3082494628854108e-21
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
 
   IUGS1977:
     reference: SteigerJager1977
     value: 4.915629820206818e-18
     uncertainty: 5.280536923884414e-21
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
 
 references:
   JaffeyEtAl1971:
-    doi: 10.1103/PhysRevC.4.1889
-    citation: Jaffey et al. (1971). Phys. Rev. C, 4(5):1889–1906
-
-  SteigerJager1977:
-    doi: 10.1016/0012-821X(77)90060-7)90060-7
-    citation: Steiger & Jäger (1977). Earth Planet. Sci. Lett., 36(3):359–362
-
-  SchonEtAl2004:
-    doi: 10.1016/j.apradiso.2003.11.027
-    citation: Schön et al. (2004). Appl. Radiat. Isot., 60(2):263–273
-
-  VillaEtAl2016:
-    doi: 10.1016/j.gca.2015.10.011
-    citation: Villa et al. (2016). Geochim. Cosmochim. Acta, 172:387–392
-
-  VillaEtAl2022:
-    doi: 10.1515/pac-2021-1202
-    citation: Villa et al. (2022). Pure Appl. Chem., 94(9):1085–1092
+    id: JaffeyEtAl1971
+    author:
+      - family: Jaffey
+        given: A. H.
+      - family: Flynn
+        given: K. F.
+      - family: Glendenin
+        given: L. E.
+      - family: Bentley
+        given: W. C.
+      - family: Essling
+        given: A. M.
+    citation-key: JaffeyEtAl1971
+    container-title: Physical Review C
+    container-title-short: Phys. Rev. C
+    DOI: 10.1103/PhysRevC.4.1889
+    ISSN: 0556-2813
+    issue: 5
+    issued:
+      - year: 1971
+    note:
+    page: 1889–1906
+    title: Precision Measurement of Half-Lives and Specific Activities ofU235andU238
+    type: article-journal
+    volume: 4
 
   KondevEtAl2021:
-    doi: 10.1088/1674-1１37/abddae
-    citation: Kondev et al. (202１). Chin. Phys. C, 45(3):3001
+    id: KondevEtAl2021
+    author:
+      - family: Kondev
+        given: F.G.
+      - family: Wang
+        given: M.
+      - family: Huang
+        given: W.J.
+      - family: Naimi
+        given: S.
+      - family: Audi
+        given: G.
+    citation-key: KondevEtAl2021
+    container-title: Chinese Physics C
+    container-title-short: Chin. Phys. C
+    DOI: 10.1088/1674-1137/abddae
+    ISSN: 1674-1137, 2058-6132
+    issue: 3
+    issued:
+      - year: 2021
+        month: 3
+        day: 1
+    language: en
+    license: http://creativecommons.org/licenses/by/3.0/
+    note:
+    page: "30001"
+    publisher: IOP Publishing
+    source: Crossref
+    title: The NUBASE2020 evaluation of nuclear physics properties
+    type: article-journal
+    URL: https://iopscience.iop.org/article/10.1088/1674-1137/abddae
+    volume: 45
+
+  Mattinson2010:
+    id: Mattinson2010
+    author:
+      - family: Mattinson
+        given: James M.
+    citation-key: Mattinson2010
+    container-title: Chemical Geology
+    container-title-short: Chem. Geol.
+    DOI: 10.1016/j.chemgeo.2010.05.007
+    ISSN: "00092541"
+    issue: 3–4
+    issued:
+      - year: 2010
+    note:
+    page: 186–198
+    title: Analysis of the relative decay constants of 235U and 238U by multi-step CA-TIMS measurements of closed-system natural zircon samples
+    type: article-journal
+    volume: 275
+
+  SchoeneEtAl2006:
+    id: SchoeneEtAl2006
+    author:
+      - family: Schoene
+        given: Blair
+      - family: Crowley
+        given: James L.
+      - family: Condon
+        given: Daniel J.
+      - family: Schmitz
+        given: Mark D.
+      - family: Bowring
+        given: Samuel A.
+    citation-key: SchoeneEtAl2006
+    container-title: Geochimica et Cosmochimica Acta
+    container-title-short: Geochim. Cosmochim. Acta
+    DOI: 10.1016/j.gca.2005.09.007
+    ISSN: "00167037"
+    issue: 2
+    issued:
+      - year: 2006
+    note:
+    page: 426–445
+    title: Reassessing the uranium decay constants for geochronology using ID-TIMS U–Pb data
+    type: article-journal
+    volume: 70
+
+  SchonEtAl2004:
+    id: SchonEtAl2004
+    author:
+      - family: Schön
+        given: R.
+      - family: Winkler
+        given: G.
+      - family: Kutschera
+        given: W.
+    citation-key: SchonEtAl2004
+    collection-title: Proceedings of the 14th International Conference on Radionuclide Metrology and its Applications, ICRM 2003
+    container-title: Applied Radiation and Isotopes
+    container-title-short: Appl. Radiat. Isot.
+    DOI: 10.1016/j.apradiso.2003.11.027
+    ISSN: 0969-8043
+    issue: 2
+    issued:
+      - year: 2004
+        month: 2
+        day: 1
+    language: en
+    note:
+    page: 263–273
+    source: ScienceDirect
+    title: A critical review of experimental data for the half-lives of the uranium isotopes 238U and 235U
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S096980430300321X
+    volume: 60
+
+  SteigerJager1977:
+    id: SteigerJager1977
+    author:
+      - family: Steiger
+        given: R. H.
+      - family: Jäger
+        given: E.
+    citation-key: SteigerJager1977
+    container-title: Earth and Planetary Science Letters
+    container-title-short: Earth Planet. Sci. Lett.
+    DOI: 10.1016/0012-821X(77)90060-7
+    ISSN: 0012-821X
+    issue: 3
+    issued:
+      - year: 1977
+        month: 10
+        day: 1
+    language: es
+    note:
+    page: 359–362
+    title: "Subcommission on geochronology: Convention on the use of decay constants in geo- and cosmochronology"
+    type: article-journal
+    volume: 36
+
+  VillaEtAl2016:
+    id: VillaEtAl2016
+    author:
+      - family: Villa
+        given: I.M.
+      - family: Bonardi
+        given: M.L.
+      - family: De Bièvre
+        given: P.
+      - family: Holden
+        given: N.E.
+      - family: Renne
+        given: P.R.
+    citation-key: VillaEtAl2016
+    container-title: Geochimica et Cosmochimica Acta
+    container-title-short: Geochim. Cosmochim. Acta
+    DOI: 10.1016/j.gca.2015.10.011
+    ISSN: "00167037"
+    issued:
+      - year: 2016
+        month: 1
+    language: en
+    note:
+    page: 387–392
+    title: IUPAC-IUGS status report on the half-lives of 238U, 235U and 234U
+    type: article-journal
+    volume: 172
+
+  VillaEtAl2022:
+    id: VillaEtAl2022
+    author:
+      - family: Villa
+        given: Igor M.
+      - family: Holden
+        given: Norman E.
+      - family: Possolo
+        given: Antonio
+      - family: Ickert
+        given: Ryan Ben
+      - family: Hibbert
+        given: David Brynn
+      - family: Renne
+        given: Paul R.
+      - family: Bonardi
+        given: Mauro L.
+      - family: Bièvre
+        given: Paul De
+    citation-key: VillaEtAl2022
+    container-title: Pure and Applied Chemistry
+    container-title-short: Pure Appl. Chem.
+    DOI: 10.1515/pac-2021-1202
+    ISSN: 1365-3075
+    issue: 9
+    issued:
+      - year: 2022
+        month: 9
+        day: 1
+    language: en
+    license: De Gruyter expressly reserves the right to use all content for commercial text and data mining within the meaning of Section 44b of the German Copyright Act.
+    note:
+    page: 1085–1092
+    publisher: De Gruyter
+    source: www.degruyterbrill.com
+    title: IUGS–IUPAC recommendations and status reports on the half-lives of 87Rb, 146Sm, 147Sm, 234U, 235U, and 238U (IUPAC Technical Report)
+    type: article-journal
+    URL: https://www.degruyterbrill.com/document/doi/10.1515/pac-2021-1202/html?lang=en
+    volume: 94

@@ -9,21 +9,20 @@ schema: Radionuclide
 schema_version: 1.0.0
 
 key: Th230
-classification:
-  stable: false
+traits:
   primordial: false
   radiogenic: true
   cosmogenic: false
   synthetic: false
   extinct: false
 
-category: long-lived
+longevity: long-lived
 element: Th
 mass_number: 230
-series: uranium238
+decay_chain: uranium238
 adopted_decay_constant: ChengEtAl2013
 geochronology_systems:
-  - U–Th
+  - U-Th
 
 decays:
   - child: Ra226
@@ -36,19 +35,94 @@ decays:
 decay_constant:
   NUBASE2020:
     reference: KondevEtAl2021
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 2.913127035623493e-13
     uncertainty: 1.1590691123170396e-15
   ChengEtAl2013:
     reference: ChengEtAl2013
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 2.9060354353970436e-16
     uncertainty: 2.9060354353970436e-16
 
 references:
-  KondevEtAl2021:
-    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
-    doi: 10.1088/1674-1137/abddae
   ChengEtAl2013:
-    citation: Cheng et al. (2013). Earth Planet. Sci. Lett., 371-372:82-91.
-    doi: 10.1016/j.epsl.2013.04.006
+    id: ChengEtAl2013
+    author:
+      - family: Cheng
+        given: Hai
+      - family: Lawrence Edwards
+        given: R.
+      - family: Shen
+        given: Chuan-Chou
+      - family: Polyak
+        given: Victor J.
+      - family: Asmerom
+        given: Yemane
+      - family: Woodhead
+        given: Jon
+      - family: Hellstrom
+        given: John
+      - family: Wang
+        given: Yongjin
+      - family: Kong
+        given: Xinggong
+      - family: Spötl
+        given: Christoph
+      - family: Wang
+        given: Xianfeng
+      - family: Calvin Alexander
+        given: E.
+    citation-key: ChengEtAl2013
+    container-title: Earth and Planetary Science Letters
+    container-title-short: Earth Planet. Sci. Lett.
+    DOI: 10.1016/j.epsl.2013.04.006
+    ISSN: 0012-821X
+    issued:
+      - year: 2013
+        month: 6
+        day: 1
+    language: en
+    note:
+    source: ScienceDirect
+    title: Improvements in 230Th dating, 230Th and 234U half-life values, and U–Th isotopic measurements by multi-collector inductively coupled plasma mass spectrometry
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S0012821X13001878
+    volume: 371–372
+
+  KondevEtAl2021:
+    id: KondevEtAl2021
+    author:
+      - family: Kondev
+        given: F.G.
+      - family: Wang
+        given: M.
+      - family: Huang
+        given: W.J.
+      - family: Naimi
+        given: S.
+      - family: Audi
+        given: G.
+    citation-key: KondevEtAl2021
+    container-title: Chinese Physics C
+    container-title-short: Chin. Phys. C
+    DOI: 10.1088/1674-1137/abddae
+    ISSN: 1674-1137, 2058-6132
+    issue: "3"
+    issued:
+      - year: 2021
+        month: 3
+        day: 1
+    language: en
+    license: http://creativecommons.org/licenses/by/3.0/
+    note:
+    page: "30001"
+    publisher: IOP Publishing
+    source: Crossref
+    title: The NUBASE2020 evaluation of nuclear physics properties
+    type: article-journal
+    URL: https://iopscience.iop.org/article/10.1088/1674-1137/abddae
+    volume: "45"

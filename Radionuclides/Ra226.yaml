@@ -9,22 +9,21 @@ schema: Radionuclide
 schema_version: 1.0.0
 
 key: Ra226
-classification:
-  stable: false
+traits:
   primordial: false
   radiogenic: true
   cosmogenic: false
   synthetic: false
   extinct: false
 
-category: intermediate
+longevity: intermediate
 element: Ra
 mass_number: 226
-series: uranium238
+decay_chain: uranium238
 adopted_decay_constant: NUBASE2020
 geochronology_systems:
-  - U–series
-  - Ra–Th
+  - U-decay_chain
+  - Ra-Th
 
 decays:
   - child: Rn222
@@ -37,11 +36,43 @@ decays:
 decay_constant:
   NUBASE2020:
     reference: KondevEtAl2021
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 1.3728405239848391e-11
     uncertainty: 5.981875921502567e-14
 
 references:
   KondevEtAl2021:
-    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
-    doi: 10.1088/1674-1137/abddae
+    id: KondevEtAl2021
+    author:
+      - family: Kondev
+        given: F.G.
+      - family: Wang
+        given: M.
+      - family: Huang
+        given: W.J.
+      - family: Naimi
+        given: S.
+      - family: Audi
+        given: G.
+    citation-key: KondevEtAl2021
+    container-title: Chinese Physics C
+    container-title-short: Chin. Phys. C
+    DOI: 10.1088/1674-1137/abddae
+    ISSN: 1674-1137, 2058-6132
+    issue: "3"
+    issued:
+      - year: 2021
+        month: 3
+        day: 1
+    language: en
+    license: http://creativecommons.org/licenses/by/3.0/
+    note:
+    page: "30001"
+    publisher: IOP Publishing
+    source: Crossref
+    title: The NUBASE2020 evaluation of nuclear physics properties
+    type: article-journal
+    URL: https://iopscience.iop.org/article/10.1088/1674-1137/abddae
+    volume: "45"

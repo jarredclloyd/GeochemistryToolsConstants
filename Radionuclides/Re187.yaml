@@ -9,21 +9,20 @@ schema: Radionuclide
 schema_version: 1.0.0
 
 key: Re187
-classification:
-  stable: false
+traits:
   primordial: true
   radiogenic: false
   cosmogenic: false
   synthetic: false
   extinct: false
 
-category: long-lived
+longevity: long-lived
 element: Re
 mass_number: 187
-series: none
+decay_chain: none
 adopted_decay_constant: SmoliarEtAl1996
 geochronology_systems:
-  - Re–Os
+  - Re-Os
 
 decays:
   - child: Os187
@@ -36,27 +35,116 @@ decays:
 decay_constant:
   SelbyEtAl2007:
     reference: SelbyEtAl2007
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 5.281883378990884e-19
     uncertainty: 1.0774180158728703e-21
   NUBASE2020:
     reference: KondevEtAl2021
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 5.280035197025719e-19
     uncertainty: 2.533895636041502e-22
   SmoliarEtAl1996:
     reference: SmoliarEtAl1996
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 5.279348277777065e-19
     uncertainty: 5.279348277777065e-19
 
 references:
   KondevEtAl2021:
-    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
-    doi: 10.1088/1674-1137/abddae
+    id: KondevEtAl2021
+    author:
+      - family: Kondev
+        given: F.G.
+      - family: Wang
+        given: M.
+      - family: Huang
+        given: W.J.
+      - family: Naimi
+        given: S.
+      - family: Audi
+        given: G.
+    citation-key: KondevEtAl2021
+    container-title: Chinese Physics C
+    container-title-short: Chin. Phys. C
+    DOI: 10.1088/1674-1137/abddae
+    ISSN: 1674-1137, 2058-6132
+    issue: "3"
+    issued:
+      - year: 2021
+        month: 3
+        day: 1
+    language: en
+    license: http://creativecommons.org/licenses/by/3.0/
+    note:
+    page: "30001"
+    publisher: IOP Publishing
+    source: Crossref
+    title: The NUBASE2020 evaluation of nuclear physics properties
+    type: article-journal
+    URL: https://iopscience.iop.org/article/10.1088/1674-1137/abddae
+    volume: "45"
+
   SelbyEtAl2007:
-    citation: Selby et al (2007). Geochim. et Cosmochim. Acta, 71(8):1999–2013.
-    doi: 10.1016/j.gca.2007.01.008
+    id: SelbyEtAl2007
+    author:
+      - family: Selby
+        given: David
+      - family: Creaser
+        given: Robert A.
+      - family: Stein
+        given: Holly J.
+      - family: Markey
+        given: Richard J.
+      - family: Hannah
+        given: Judith L.
+    citation-key: SelbyEtAl2007
+    container-title: Geochimica et Cosmochimica Acta
+    container-title-short: Geochim. Cosmochim. Acta
+    DOI: 10.1016/j.gca.2007.01.008
+    ISSN: 0016-7037
+    issue: "8"
+    issued:
+      - year: 2007
+        month: 4
+        day: 15
+    language: en
+    note:
+    page: 1999–2013
+    source: ScienceDirect
+    title: Assessment of the 187Re decay constant by cross calibration of Re–Os molybdenite and U–Pb zircon chronometers in magmatic ore systems
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S0016703707000269
+    volume: "71"
+
   SmoliarEtAl1996:
-    citation: Smoliar et al. (1996). Science, 271(5252), 1099–1102.
-    doi: 10.1126/science.271.5252.1099
+    id: SmoliarEtAl1996
+    author:
+      - family: Smoliar
+        given: Michael I.
+      - family: Walker
+        given: Richard J.
+      - family: Morgan
+        given: John W.
+    citation-key: SmoliarEtAl1996
+    container-title: Science
+    DOI: 10.1126/science.271.5252.1099
+    issue: "5252"
+    issued:
+      - year: 1996
+        month: 2
+        day: 23
+    language: en
+    note:
+    page: 1099–1102
+    publisher: American Association for the Advancement of Science
+    source: science.org (Atypon)
+    title: Re-Os ages of group IIA, IIIA, IVA, and IVB iron meteorites
+    type: article-journal
+    URL: https://www.science.org/doi/10.1126/science.271.5252.1099
+    volume: "271"

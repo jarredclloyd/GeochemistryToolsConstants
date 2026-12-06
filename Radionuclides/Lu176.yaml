@@ -9,21 +9,20 @@ schema: Radionuclide
 schema_version: 1.0.0
 
 key: Lu176
-classification:
-  stable: false
+traits:
   primordial: true
   radiogenic: false
   cosmogenic: false
   synthetic: false
   extinct: false
 
-category: long-lived
+longevity: long-lived
 element: Lu
 mass_number: 176
-series: none
+decay_chain: none
 adopted_decay_constant: SoderlundEtAl2004
 geochronology_systems:
-  - Lu–Hf
+  - Lu-Hf
 
 decays:
   - child: Hf176
@@ -36,29 +35,123 @@ decays:
 decay_constant:
   NUBASE2020:
     reference: KondevEtAl2021
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 5.934876478951942e-19
     uncertainty: 2.7260983556385578e-21
 
   SoderlundEtAl2004:
     reference: SoderlundEtAl2004
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 5.916165994879204e-19
     uncertainty: 2.5350470251223157e-21
 
   HultEtAl2014:
     reference: HultEtAl2014
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 5.900281475434803e-19
     uncertainty: 4.596345737975375e-21
 
 references:
-  KondevEtAl2021:
-    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
-    doi: 10.1088/1674-1137/abddae
-  SoderlundEtAl2004:
-    citation: Söderlund et al. (2004). Earth Planet. Sci. Lett., 219(3), 311–324.
-    doi: 10.1016/S0012-821X(04)00012-3
   HultEtAl2014:
-    citation: Hult et al. (2014). Appl. Radiat. Isot. 87:112-117
-    doi: 10.1016/j.apradiso.2013.11.071
+    id: HultEtAl2014
+    author:
+      - family: Hult
+        given: Mikael
+      - family: Vidmar
+        given: Tim
+      - family: Rosengård
+        given: Ulf
+      - family: Marissens
+        given: Gerd
+      - family: Lutter
+        given: Guillaume
+      - family: Sahin
+        given: Namik
+    citation-key: HultEtAl2014
+    collection-title: Proceedings of the 19th International Conference on Radionuclide Metrology and its Applications 17–21 June 2013, Antwerp, Belgium
+    container-title: Applied Radiation and Isotopes
+    container-title-short: Appl. Radiat. Isot.
+    DOI: 10.1016/j.apradiso.2013.11.071
+    ISSN: 0969-8043
+    issued:
+      - year: 2014
+        month: 5
+        day: 1
+    language: en
+    note:
+    page: 112–117
+    source: ScienceDirect
+    title: Half-life measurements of lutetium-176 using underground HPGe-detectors
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S0969804313005204
+    volume: "87"
+
+  KondevEtAl2021:
+    id: KondevEtAl2021
+    author:
+      - family: Kondev
+        given: F.G.
+      - family: Wang
+        given: M.
+      - family: Huang
+        given: W.J.
+      - family: Naimi
+        given: S.
+      - family: Audi
+        given: G.
+    citation-key: KondevEtAl2021
+    container-title: Chinese Physics C
+    container-title-short: Chin. Phys. C
+    DOI: 10.1088/1674-1137/abddae
+    ISSN: 1674-1137, 2058-6132
+    issue: "3"
+    issued:
+      - year: 2021
+        month: 3
+        day: 1
+    language: en
+    license: http://creativecommons.org/licenses/by/3.0/
+    note:
+    page: "30001"
+    publisher: IOP Publishing
+    source: Crossref
+    title: The NUBASE2020 evaluation of nuclear physics properties
+    type: article-journal
+    URL: https://iopscience.iop.org/article/10.1088/1674-1137/abddae
+    volume: "45"
+
+  SoderlundEtAl2004:
+    id: SoderlundEtAl2004
+    author:
+      - family: Söderlund
+        given: Ulf
+      - family: Patchett
+        given: P. Jonathan
+      - family: Vervoort
+        given: Jeffrey D
+      - family: Isachsen
+        given: Clark E
+    citation-key: SoderlundEtAl2004
+    container-title: Earth and Planetary Science Letters
+    container-title-short: Earth Planet. Sci. Lett.
+    DOI: 10.1016/S0012-821X(04)00012-3
+    ISSN: 0012-821X
+    issue: "3"
+    issued:
+      - year: 2004
+        month: 3
+        day: 15
+    language: en
+    note:
+    page: 311–324
+    source: ScienceDirect
+    title: The 176Lu decay constant determined by Lu–Hf and U–Pb isotope systematics of Precambrian mafic intrusions
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S0012821X04000123
+    volume: "219"

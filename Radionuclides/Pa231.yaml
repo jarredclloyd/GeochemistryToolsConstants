@@ -9,21 +9,20 @@ schema: Radionuclide
 schema_version: 1.0.0
 
 key: Pa231
-classification:
-  stable: false
+traits:
   primordial: false
   radiogenic: true
   cosmogenic: false
   synthetic: false
   extinct: false
 
-category: intermediate
+longevity: intermediate
 element: Pa
 mass_number: 231
-series: uranium235
+decay_chain: uranium235
 adopted_decay_constant: JeromeEtAl2020
 geochronology_systems:
-  - U–Pa
+  - U-Pa
 
 decays:
   - child: Ac227
@@ -36,19 +35,102 @@ decays:
 decay_constant:
   NUBASE2020:
     reference: KondevEtAl2021
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 6.727405160367882e-13
     uncertainty: 4.1209219971625615e-15
   JeromeEtAl2020:
     reference: JeromeEtAl2020
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 6.743332819923584e-13
     uncertainty: 5.379446358923378e-15
 
 references:
   KondevEtAl2021:
-    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
-    doi: 10.1088/1674-1137/abddae
+    id: KondevEtAl2021
+    author:
+      - family: Kondev
+        given: F.G.
+      - family: Wang
+        given: M.
+      - family: Huang
+        given: W.J.
+      - family: Naimi
+        given: S.
+      - family: Audi
+        given: G.
+    citation-key: KondevEtAl2021
+    container-title: Chinese Physics C
+    container-title-short: Chin. Phys. C
+    DOI: 10.1088/1674-1137/abddae
+    ISSN: 1674-1137, 2058-6132
+    issue: "3"
+    issued:
+      - year: 2021
+        month: 3
+        day: 1
+    language: en
+    license: http://creativecommons.org/licenses/by/3.0/
+    note:
+    page: "30001"
+    publisher: IOP Publishing
+    source: Crossref
+    title: The NUBASE2020 evaluation of nuclear physics properties
+    type: article-journal
+    URL: https://iopscience.iop.org/article/10.1088/1674-1137/abddae
+    volume: "45"
   JeromeEtAl2020:
-    citation: Jerome et al. (2020). Appl. Radiat. Isot., 155:108837.
-    doi: 10.1016/j.apradiso.2019.108837
+    id: JeromeEtAl2020
+    author:
+      - family: Jerome
+        given: Simon
+      - family: Bobin
+        given: Christophe
+      - family: Cassette
+        given: Philippe
+      - family: Dersch
+        given: Rainer
+      - family: Galea
+        given: Raphael
+      - family: Liu
+        given: Haoran
+      - family: Honig
+        given: Anja
+      - family: Keightley
+        given: John
+      - family: Kossert
+        given: Karsten
+      - family: Liang
+        given: Juncheng
+      - family: Marouli
+        given: Maria
+      - family: Michotte
+        given: Carine
+      - family: Pommé
+        given: Stefaan
+      - family: Röttger
+        given: Stefan
+      - family: Williams
+        given: Ross
+      - family: Zhang
+        given: Ming
+    citation-key: JeromeEtAl2020
+    container-title: Applied Radiation and Isotopes
+    container-title-short: Appl. Radiat. Isot.
+    DOI: 10.1016/j.apradiso.2019.108837
+    ISSN: 0969-8043
+    issued:
+      - year: 2020
+        month: 1
+        day: 1
+    language: en
+    note:
+    page: "108837"
+    source: ScienceDirect
+    title: Half-life determination and comparison of activity standards of 231Pa
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S0969804319304373
+    volume: "155"

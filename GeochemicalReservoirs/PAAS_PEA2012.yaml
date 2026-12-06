@@ -1,0 +1,132 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
+#
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemicalReservoirs.schema.json
+
+schema: GeochemicalReservoirs
+schema_version: 1.0.0
+
+key: PAAS_PEA2012
+name: Post Archean Australian Shale
+reservoir: Shale
+reference:
+  id: PourmandEtAl2012
+  author:
+    - family: Pourmand
+      given: Ali
+    - family: Dauphas
+      given: Nicolas
+    - family: Ireland
+      given: Thomas J.
+  citation-key: PourmandEtAl2012
+  container-title: Chemical Geology
+  container-title-short: Chem. Geol.
+  DOI: 10.1016/j.chemgeo.2011.08.011
+  ISSN: "00092541"
+  issued:
+    - year: 2012
+  note:
+  page: 38–54
+  title: "A novel extraction chromatography and MC-ICP-MS technique for rapid analysis of REE, Sc and Y: Revising CI-chondrite and Post-Archean Australian Shale (PAAS) abundances"
+  type: article-journal
+  volume: 291
+
+elemental_concentrations:
+  Lu:
+    value: 0.4386
+    uncertainty: 0.082
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Yb:
+    value: 3.012
+    uncertainty: 0.5821
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Tm:
+    value: 0.451
+    uncertainty: 0.0894
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Er:
+    value: 3.075
+    uncertainty: 0.6184
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ho:
+    value: 1.053
+    uncertainty: 0.2165
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Dy:
+    value: 5.325
+    uncertainty: 1.1156
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Tb:
+    value: 0.8914
+    uncertainty: 0.1884
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Gd:
+    value: 6.043
+    uncertainty: 1.304
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Eu:
+    value: 1.215
+    uncertainty: 0.2819
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Sm:
+    value: 6.884
+    uncertainty: 1.4121
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Nd:
+    value: 37.32
+    uncertainty: 7.0715
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Pr:
+    value: 10.15
+    uncertainty: 1.8385
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ce:
+    value: 88.25
+    uncertainty: 15.7763
+    units:
+      unitful: μg/g
+      machine: ug/g
+  La:
+    value: 44.56
+    uncertainty: 7.6188
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Y:
+    value: 27.31
+    uncertainty: 5.3647
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Sc:
+    value: 15.89
+    uncertainty: 2.2587
+    units:
+      unitful: μg/g
+      machine: ug/g

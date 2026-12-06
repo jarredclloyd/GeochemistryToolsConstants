@@ -9,21 +9,20 @@ schema: Radionuclide
 schema_version: 1.0.0
 
 key: Sm146
-classification:
-  stable: false
+traits:
   primordial: false
   radiogenic: false
   cosmogenic: false
   synthetic: false
   extinct: true
 
-category: extinct
+longevity: extinct
 element: Sm
-series: none
+decay_chain: none
 mass_number: 146
 adopted_decay_constant: MeissnerEtAl1987
 geochronology_systems:
-  - Sm–Nd
+  - Sm-Nd
 
 decays:
   - child: Nd142
@@ -35,25 +34,150 @@ decays:
 decay_constant:
   MeissnerEtAl1987:
     reference: MeissnerEtAl1987
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 2.1304082178108757e-16
     uncertainty: 9.298580970076568e-18
   NUBASE2020:
     reference: KondevEtAl2021
-    units: s^-1
+    units:
+      unitful: s^-1
+      machine: s-1
     value: 3.230143801264873e-16
     uncertainty: 3.32514803071384e-17
 
 references:
   KondevEtAl2021:
-    citation: Kondev et al. (2021). Chin. Phys. C, 45(3):30001.
-    doi: 10.1088/1674-1137/abddae
-  VillaEtAl2020:
-    citation: Villa et al. (2020). Geochim. et Cosmochim. Acta, 285:70–77.
-    doi: 10.1016/j.gca.2020.06.022
+    id: KondevEtAl2021
+    author:
+      - family: Kondev
+        given: F.G.
+      - family: Wang
+        given: M.
+      - family: Huang
+        given: W.J.
+      - family: Naimi
+        given: S.
+      - family: Audi
+        given: G.
+    citation-key: KondevEtAl2021
+    container-title: Chinese Physics C
+    container-title-short: Chin. Phys. C
+    DOI: 10.1088/1674-1137/abddae
+    ISSN: 1674-1137, 2058-6132
+    issue: "3"
+    issued:
+      - year: 2021
+        month: 3
+        day: 1
+    language: en
+    license: http://creativecommons.org/licenses/by/3.0/
+    note:
+    page: "30001"
+    publisher: IOP Publishing
+    source: Crossref
+    title: The NUBASE2020 evaluation of nuclear physics properties
+    type: article-journal
+    URL: https://iopscience.iop.org/article/10.1088/1674-1137/abddae
+    volume: "45"
+
   MeissnerEtAl1987:
-    citation: Meissner et al. (1987). Z. Phys. At. Nucl., 327(2):171–174.
-    doi: 10.1007/BF01292406
+    id: MeissnerEtAl1987
+    author:
+      - family: Meissner
+        given: F.
+      - family: Schmidt-Ott
+        given: W. -D.
+      - family: Ziegeler
+        given: L.
+    citation-key: MeissnerEtAl1987
+    container-title: Zeitschrift Für Physik a Atomic Nuclei
+    container-title-short: Z. Phys. At. Nucl.
+    DOI: 10.1007/BF01292406
+    ISSN: 0939-7922
+    issue: "2"
+    issued:
+      - year: 1987
+        month: 6
+        day: 1
+    language: en
+    note:
+    page: 171–174
+    source: Springer Link
+    title: Half-life and α-ray energy of146Sm
+    type: article-journal
+    URL: https://doi.org/10.1007/BF01292406
+    volume: "327"
+
+  VillaEtAl2020:
+    id: VillaEtAl2020
+    author:
+      - family: Villa
+        given: I.M.
+      - family: Holden
+        given: N.E.
+      - family: Possolo
+        given: A.
+      - family: Ickert
+        given: R.B.
+      - family: Hibbert
+        given: D.B.
+      - family: Renne
+        given: P.R.
+    citation-key: VillaEtAl2020
+    container-title: Geochimica et Cosmochimica Acta
+    container-title-short: Geochim. Cosmochim. Acta
+    DOI: 10.1016/j.gca.2020.06.022
+    ISSN: 0016-7037
+    issued:
+      - year: 2020
+        month: 9
+    language: en
+    note:
+    page: 70–77
+    source: ScienceDirect
+    title: IUPAC-IUGS recommendation on the half-lives of 147Sm and 146Sm
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/S0016703720303823
+    volume: "285"
+
   VillaEtAl2022:
-    citation: Villa et al. (2022). Pure Appl. Chem., 94(9):1085–1092.
-    doi: 10.1515/pac-2021-1202
+    id: VillaEtAl2022
+    author:
+      - family: Villa
+        given: Igor M.
+      - family: Holden
+        given: Norman E.
+      - family: Possolo
+        given: Antonio
+      - family: Ickert
+        given: Ryan Ben
+      - family: Hibbert
+        given: David Brynn
+      - family: Renne
+        given: Paul R.
+      - family: Bonardi
+        given: Mauro L.
+      - family: Bièvre
+        given: Paul De
+    citation-key: VillaEtAl2022
+    container-title: Pure and Applied Chemistry
+    container-title-short: Pure Appl. Chem.
+    DOI: 10.1515/pac-2021-1202
+    ISSN: 1365-3075
+    issue: "9"
+    issued:
+      - year: 2022
+        month: 9
+        day: 1
+    language: en
+    license: De Gruyter expressly reserves the right to use all content for commercial text and data mining within the meaning of Section 44b of the German Copyright Act.
+    note:
+    page: 1085–1092
+    publisher: De Gruyter
+    source: www.degruyterbrill.com
+    title: IUGS–IUPAC recommendations and status reports on the half-lives of 87Rb, 146Sm, 147Sm, 234U, 235U, and 238U (IUPAC Technical Report)
+    type: article-journal
+    URL: https://www.degruyterbrill.com/document/doi/10.1515/pac-2021-1202/html?lang=en
+    volume: "94"

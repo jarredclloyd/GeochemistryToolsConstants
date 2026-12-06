@@ -1,0 +1,511 @@
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
+#
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemicalReservoirs.schema.json
+
+schema: GeochemicalReservoirs
+schema_version: 1.0.0
+
+key: CI_CHONDRITE_PO2014
+name: CI-chondrite, Palme & O'Neill 2014
+reservoir: chondrite
+reference:
+  id: PalmeONeill2014
+  author:
+    - family: Palme
+      given: H.
+    - family: O'Neill
+      given: Hugh St C.
+  citation-key: PalmeONeill2014
+  container-title: Treatise on Geochemistry
+  DOI: 10.1016/B978-0-08-095975-7.00201-1
+  edition: "2"
+  editor:
+    - family: Holland
+      given: Heinrich D.
+    - family: Turekian
+      given: Karl K.
+  ISBN: 978-0-08-098300-4
+  issued:
+    - year: 2014
+      month: 1
+      day: 1
+  language: en-US
+  note:
+  page: 1–39
+  publisher: Elsevier
+  publisher-place: Oxford
+  title: Cosmochemical Estimates of Mantle Composition
+  type: chapter
+
+elemental_concentrations:
+  U:
+    value: 0.0081
+    uncertainty: 0.000567
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Th:
+    value: 0.03
+    uncertainty: 0.0021
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Bi:
+    value: 0.11
+    uncertainty: 0.0099
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Pb:
+    value: 2.62
+    uncertainty: 0.2096
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Tl:
+    value: 0.14
+    uncertainty: 0.0154
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Hg:
+    value: 0.35
+    uncertainty: 0.175
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Au:
+    value: 0.148
+    uncertainty: 0.01776
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Pt:
+    value: 0.925
+    uncertainty: 0.04625
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ir:
+    value: 0.469
+    uncertainty: 0.02345
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Os:
+    value: 0.495
+    uncertainty: 0.02475
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Re:
+    value: 0.04
+    uncertainty: 0.002
+    units:
+      unitful: μg/g
+      machine: ug/g
+  W:
+    value: 0.096
+    uncertainty: 0.0096
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ta:
+    value: 0.015
+    uncertainty: 0.0015
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Hf:
+    value: 0.1065
+    uncertainty: 0.003195
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Lu:
+    value: 0.02503
+    uncertainty: 0.0007509
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Yb:
+    value: 0.1687
+    uncertainty: 0.005061
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Tm:
+    value: 0.02609
+    uncertainty: 0.0007827
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Er:
+    value: 0.1655
+    uncertainty: 0.004965
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ho:
+    value: 0.05644
+    uncertainty: 0.0016932
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Dy:
+    value: 0.2558
+    uncertainty: 0.007674
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Tb:
+    value: 0.03797
+    uncertainty: 0.0011391
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Gd:
+    value: 0.2069
+    uncertainty: 0.006207
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Eu:
+    value: 0.05883
+    uncertainty: 0.0017649
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Sm:
+    value: 0.1536
+    uncertainty: 0.004608
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Nd:
+    value: 0.4737
+    uncertainty: 0.014211
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Pr:
+    value: 0.0939
+    uncertainty: 0.002817
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ce:
+    value: 0.6194
+    uncertainty: 0.018582
+    units:
+      unitful: μg/g
+      machine: ug/g
+  La:
+    value: 0.2414
+    uncertainty: 0.007242
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ba:
+    value: 2.42
+    uncertainty: 0.121
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Cs:
+    value: 0.188
+    uncertainty: 0.01128
+    units:
+      unitful: μg/g
+      machine: ug/g
+  I:
+    value: 0.53
+    uncertainty: 0.106
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Te:
+    value: 2.28
+    uncertainty: 0.1596
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Sb:
+    value: 0.145
+    uncertainty: 0.0203
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Sn:
+    value: 1.63
+    uncertainty: 0.2445
+    units:
+      unitful: μg/g
+      machine: ug/g
+  In:
+    value: 0.0778
+    uncertainty: 0.00389
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Cd:
+    value: 0.674
+    uncertainty: 0.04718
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ag:
+    value: 0.201
+    uncertainty: 0.01809
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Pd:
+    value: 0.56
+    uncertainty: 0.0224
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Rh:
+    value: 0.132
+    uncertainty: 0.0066
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ru:
+    value: 0.69
+    uncertainty: 0.0345
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Mo:
+    value: 0.961
+    uncertainty: 0.0961
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Nb:
+    value: 0.283
+    uncertainty: 0.0283
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Zr:
+    value: 3.63
+    uncertainty: 0.1815
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Y:
+    value: 1.46
+    uncertainty: 0.073
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Sr:
+    value: 7.79
+    uncertainty: 0.5453
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Rb:
+    value: 2.32
+    uncertainty: 0.1856
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Br:
+    value: 3.26
+    uncertainty: 0.489
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Se:
+    value: 20.3
+    uncertainty: 1.421
+    units:
+      unitful: μg/g
+      machine: ug/g
+  As:
+    value: 1.74
+    uncertainty: 0.1566
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ge:
+    value: 32.6
+    uncertainty: 2.934
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ga:
+    value: 9.62
+    uncertainty: 0.5772
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Zn:
+    value: 309.0
+    uncertainty: 12.36
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Cu:
+    value: 133.0
+    uncertainty: 18.62
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ni:
+    value: 10910.0
+    uncertainty: 763.7
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Co:
+    value: 513.0
+    uncertainty: 20.52
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Fe:
+    value: 186600.0
+    uncertainty: 7464.0
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Mn:
+    value: 1916.0
+    uncertainty: 114.96
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Cr:
+    value: 2623.0
+    uncertainty: 131.15
+    units:
+      unitful: μg/g
+      machine: ug/g
+  V:
+    value: 54.6
+    uncertainty: 3.276
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ti:
+    value: 447.0
+    uncertainty: 31.29
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Sc:
+    value: 5.81
+    uncertainty: 0.3486
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Ca:
+    value: 9110.0
+    uncertainty: 546.6
+    units:
+      unitful: μg/g
+      machine: ug/g
+  K:
+    value: 546.0
+    uncertainty: 49.14
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Cl:
+    value: 698.0
+    uncertainty: 104.7
+    units:
+      unitful: μg/g
+      machine: ug/g
+  S:
+    value: 53500.0
+    uncertainty: 2675.0
+    units:
+      unitful: μg/g
+      machine: ug/g
+  P:
+    value: 985.0
+    uncertainty: 78.8
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Si:
+    value: 107000.0
+    uncertainty: 3210.0
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Al:
+    value: 8400.0
+    uncertainty: 504.0
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Mg:
+    value: 95400.0
+    uncertainty: 3816.0
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Na:
+    value: 4962.0
+    uncertainty: 446.58
+    units:
+      unitful: μg/g
+      machine: ug/g
+  F:
+    value: 58.2
+    uncertainty: 9.312
+    units:
+      unitful: μg/g
+      machine: ug/g
+  O:
+    value: 459000.0
+    uncertainty: 45900.0
+    units:
+      unitful: μg/g
+      machine: ug/g
+  N:
+    value: 2950.0
+    uncertainty: 442.5
+    units:
+      unitful: μg/g
+      machine: ug/g
+  C:
+    value: 34800.0
+    uncertainty: 3480.0
+    units:
+      unitful: μg/g
+      machine: ug/g
+  B:
+    value: 0.775
+    uncertainty: 0.0775
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Be:
+    value: 0.0219
+    uncertainty: 0.001533
+    units:
+      unitful: μg/g
+      machine: ug/g
+  Li:
+    value: 1.45
+    uncertainty: 0.145
+    units:
+      unitful: μg/g
+      machine: ug/g
+  H:
+    value: 19700.0
+    uncertainty: 1970.0
+    units:
+      unitful: μg/g
+      machine: ug/g
