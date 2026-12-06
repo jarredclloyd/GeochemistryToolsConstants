@@ -1,20 +1,21 @@
-# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
 #
-# SPDX-License-Identifier: MPL-2.0
-refmatID: BtEntireCreek
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemistryReferenceMaterials.schema.json
+
+schema: GeochemistryReferenceMaterial
+schema_version: 1.0.0
+
+id: bt_EntireCreek
 IGSN:
 name: Entire Creek biotite
 description: Biotite from deformed pegmatite close to Entire Creek in the ruby mine area of the Harts Range Australia.
 material: mica
 aliases: [Entire Creek, EntireCreek, EntireCreekBt, ECBt]
 notes: Used as an accuracy check reference material for Rb-Sr geochronology; isochronous; age from Mortimer et al. (1987) recalculated using the decay constant of Villa et al. (2015) doi.org/10.1016/j.gca.2015.05.025; initial Sr from whole rock TIMS data of Mortimer et al. (1987)
-references:
-  [
-    MortimerEtAl1987 doi.org/10.1016/0024-4937(87)90029-6,
-    GlorieEtAl2024 doi.org/10.5194/gchron-6-21-2024,
-  ]
-elemental_concentrations:
-isotopic_abundances:
+
 isotopic_ratios:
   Sr87Sr86i:
     isotope1: Sr87
@@ -28,8 +29,70 @@ isotopic_ratios:
     value: 1.3646
     uncertainty: 0.0061
     ratio_type: atomic
+
 age_data:
   RbSr:
     value: 312.1
     uncertainty: 1.8
-    units: Ma
+    units:
+      unitful: Ma
+      machine: Ma
+
+references:
+  GlorieEtAl2024:
+    id: GlorieEtAl2024
+    author:
+      - family: Glorie
+        given: Stijn
+      - family: Gilbert
+        given: Sarah E.
+      - family: Hand
+        given: Martin
+      - family: Lloyd
+        given: Jarred C.
+    citation-key: GlorieEtAl2024
+    container-title: Geochronology
+    DOI: 10.5194/gchron-6-21-2024
+    ISSN: 2628-3697
+    issue: "1"
+    issued:
+      - year: 2024
+        month: 1
+        day: 17
+    language: en
+    license: Creative Commons Attribution 4.0 International License (CC-BY)
+    note:
+    page: 21–36
+    publisher: Copernicus GmbH
+    source: Copernicus Online Journals
+    title: "Calibration methods for laser ablation Rb–Sr geochronology: comparisons and recommendation based on NIST glass and natural reference materials"
+    title-short: Calibration methods for laser ablation Rb–Sr geochronology
+    type: article-journal
+    URL: https://gchron.copernicus.org/articles/6/21/2024/
+    volume: "6"
+
+  MortimerEtAl1987:
+    id: MortimerEtAl1987
+    author:
+      - family: Mortimer
+        given: G.E.
+      - family: Cooper
+        given: J.A.
+      - family: James
+        given: P.R.
+    citation-key: MortimerEtAl1987
+    container-title: Lithos
+    DOI: 10.1016/0024-4937(87)90029-6
+    ISSN: 0024-4937
+    issue: "6"
+    issued:
+      - year: 1987
+        month: 12
+    language: en
+    note:
+    page: 445–467
+    source: ScienceDirect
+    title: U–Pb and Rb–Sr geochronology and geological evolution of the Harts Range ruby mine area of the Arunta Inlier, central Australia
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/0024493787900296
+    volume: "20"

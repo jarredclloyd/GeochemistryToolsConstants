@@ -1,16 +1,21 @@
-# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
 #
-# SPDX-License-Identifier: MPL-2.0
-refmatID: MsRobinsFolly
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemistryReferenceMaterials.schema.json
+
+schema: GeochemistryReferenceMaterial
+schema_version: 1.0.0
+
+id: ms_RobinsFolly
 IGSN:
 name: Robins Folly Muscovite
 description: Muscovite from undeformed pegmatite close to "Robins Folly" in the ruby mine area of the Harts Range Australia.
 material: mica
 aliases: [Robins Folly, RobinsFolly, RobinsFollyMsc, RFMsc]
 notes: Used as an accuracy check reference material for Rb-Sr geochronology; isochronous; age from Mortimer et al. (1987) recalculated using the decay constant of Villa et al. (2015) doi.org/10.1016/j.gca.2015.05.025; initial Sr from whole rock TIMS data of Mortimer et al. (1987)
-references: [MortimerEtAl1987 doi.org/10.1016/0024-4937(87)90029-6]
-elemental_concentrations:
-isotopic_abundances:
+
 isotopic_ratios:
   Sr87Sr86i:
     isotope1: Sr87
@@ -24,8 +29,66 @@ isotopic_ratios:
     value: 1.3432
     uncertainty: 0.0051
     ratio_type: atomic
+
 age_data:
   RbSr:
     value: 320
     uncertainty: 22
-    units: Ma
+    units:
+      unitful: Ma
+      machine: Ma
+
+references:
+  GilbertEtAl2026:
+    id: GilbertEtAl2026
+    author:
+      - family: Gilbert
+        given: Sarah E.
+      - family: Glorie
+        given: Stijn
+      - family: Lloyd
+        given: Jarred C.
+    citation-key: GilbertEtAl2026
+    container-title: Geochronology
+    DOI: 10.5194/gchron-8-661-2026
+    ISSN: 2628-3697
+    issue: "4"
+    issued:
+      - year: 2026
+        month: 10
+        day: 22
+    language: en
+    note:
+    page: 661–678
+    publisher: Copernicus GmbH
+    source: Copernicus Online Journals
+    title: Coupled K–Ca and Rb–Sr dating by LA-ICP-MS/MS – reaction gas optimisation and geological applications
+    type: article-journal
+    URL: https://gchron.copernicus.org/articles/8/661/2026/
+    volume: "8"
+
+  MortimerEtAl1987:
+    id: MortimerEtAl1987
+    author:
+      - family: Mortimer
+        given: G.E.
+      - family: Cooper
+        given: J.A.
+      - family: James
+        given: P.R.
+    citation-key: MortimerEtAl1987
+    container-title: Lithos
+    DOI: 10.1016/0024-4937(87)90029-6
+    ISSN: 0024-4937
+    issue: "6"
+    issued:
+      - year: 1987
+        month: 12
+    language: en
+    note:
+    page: 445–467
+    source: ScienceDirect
+    title: U–Pb and Rb–Sr geochronology and geological evolution of the Harts Range ruby mine area of the Arunta Inlier, central Australia
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/0024493787900296
+    volume: "20"

@@ -1,251 +1,370 @@
-# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
 #
-# SPDX-License-Identifier: MPL-2.0
-refmatID: gBCR2G
+# SPDX-License-Identifier: CC-BY-4.0
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemistryReferenceMaterials.schema.json
+
+schema: GeochemistryReferenceMaterial
+schema_version: 1.0.0
+
+id: g_BCR2G
 name: BCR-2g (Columbia River Basalt Glass)
 IGSN:
 description: Natural glass, basaltic composition
 material: glass
 aliases: [BCR2G, BCR-2G]
 notes: BCR-2g and BCR-2ga are assumed to be identical
-references:
-  - United States Geological Survey (2022). Reference Material Information Sheet. https://www.usgs.gov/media/files/bcr-2g-microanalysis-reference-material-information-sheet,
-  - Jochum et al. (2005). Geostand. Geoanal. Res., 29(3):285–302. https://doi.org/10.1111/j.1751-908X.2005.tb00901.x
 
 elemental_concentrations:
   Ag:
     value: 0.5
     uncertainty: 0.4
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Al:
     value: 70913
     uncertainty: 0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ba:
     value: 683.0
     uncertainty: 7.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Be:
     value: 2.3
     uncertainty: 0.4
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Bi:
     value: 0.05
     uncertainty: 0.01
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ca:
     value: 50429
     uncertainty: 0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Cd:
     value: 0.2
     uncertainty: 0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ce:
     value: 53.3
     uncertainty: 0.5
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Co:
     value: 38.0
     uncertainty: 2.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Cr:
     value: 17.0
     uncertainty: 2.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Cs:
     value: 1.16
     uncertainty: 0.07
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Cu:
     value: 21.0
     uncertainty: 5.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Dy:
     value: 6.44
     uncertainty: 0.06
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Er:
     value: 3.7
     uncertainty: 0.04
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Eu:
     value: 1.97
     uncertainty: 0.02
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Fe:
     value: 96385
     uncertainty: 0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ga:
     value: 23.0
     uncertainty: 1.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Gd:
     value: 6.71
     uncertainty: 0.07
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ge:
     value: 1.5
     uncertainty: 0.1
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Hf:
     value: 4.84
     uncertainty: 0.28
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ho:
     value: 1.27
     uncertainty: 0.08
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   In:
     value: 0.11
     uncertainty: 0.02
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   K:
     value: 14900.0
     uncertainty: 150.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   La:
     value: 24.7
     uncertainty: 0.3
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Li:
     value: 9.0
     uncertainty: 1.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Lu:
     value: 0.503
     uncertainty: 0.005
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Mg:
     value: 21467
     uncertainty: 0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Mn:
     value: 1550.0
     uncertainty: 70.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Mo:
     value: 270.0
     uncertainty: 30.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Na:
     value: 23962
     uncertainty: 0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Nb:
     value: 12.5
     uncertainty: 1.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Nd:
     value: 28.9
     uncertainty: 0.3
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ni:
     value: 13.0
     uncertainty: 2.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   P:
     value: 1615
     uncertainty: 0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Pb:
     value: 11.0
     uncertainty: 1.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Pr:
     value: 6.7
     uncertainty: 0.4
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Pt:
     value: 0.78
     uncertainty: 0.6
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Rb:
     value: 47.0
     uncertainty: 0.5
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Re:
     value: 0.0062
     uncertainty: 0.0007
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Sb:
     value: 0.35
     uncertainty: 0.08
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Sc:
     value: 33.0
     uncertainty: 2.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Si:
     value: 254270
     uncertainty: 0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Sm:
     value: 6.59
     uncertainty: 0.07
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Sn:
     value: 2.6
     uncertainty: 0.4
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Sr:
     value: 342.0
     uncertainty: 4.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ta:
     value: 0.78
     uncertainty: 0.06
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Tb:
     value: 1.02
     uncertainty: 0.08
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Th:
     value: 5.9
     uncertainty: 0.3
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ti:
     value: 14100.0
     uncertainty: 1000.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Tl:
     value: 0.3
     uncertainty: 0.1
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Tm:
     value: 0.51
     uncertainty: 0.04
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   U:
     value: 1.69
     uncertainty: 0.12
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   V:
     value: 425.0
     uncertainty: 18.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   W:
     value: 0.5
     uncertainty: 0.07
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Y:
     value: 35.0
     uncertainty: 3.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Yb:
     value: 3.39
     uncertainty: 0.03
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Zn:
     value: 125.0
     uncertainty: 5.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Zr:
     value: 184.0
     uncertainty: 15.0
-    units: μg/g
-isotopic_abundances:
+    units:
+      unitful: μg/g
+      machine: ug/g
+
 isotopic_ratios:
   Pb206Pb204:
     isotope1: Pb206
@@ -299,4 +418,52 @@ age_data:
   eruption:
     value: 16.15
     uncertainty: 0.5
-    units: Ma
+    units:
+      unitful: Ma
+      machine: Ma
+
+references:
+  BCR2G_2022:
+    id: BCR2-G-2022
+    citation-key: BCR2-G-2022
+    genre: Reference Material Information Sheet
+    issued:
+      - year: 2022
+        month: 7
+        day: 6
+    language: en
+    note:
+    publisher: United States Geological Survey
+    title: BCR-2g and BCR-2ga (Columbia River Basalt Glass)
+    type: report
+    URL: https://www.usgs.gov/media/files/bcr-2g-microanalysis-reference-material-information-sheet
+
+  JochumEtAl2005:
+    id: JochumEtAl2005
+    author:
+      - family: Jochum
+        given: Klaus Peter
+      - family: Willbold
+        given: Matthias
+      - family: Raczek
+        given: Ingrid
+      - family: Stoll
+        given: Brigitte
+      - family: Herwig
+        given: Kirstin
+    citation-key: JochumEtAl2005
+    container-title: Geostandards and Geoanalytical Research
+    container-title-short: Geostand. Geoanalytical Res.
+    DOI: 10.1111/j.1751-908X.2005.tb00901.x
+    ISSN: 1751-908X
+    issue: "3"
+    issued:
+      - year: 2005
+    language: en
+    note:
+    page: 285–302
+    source: Wiley Online Library
+    title: Chemical Characterisation of the USGS Reference Glasses GSA-1G, GSC-1G, GSD-1G, GSE-1G, BCR-2G, BHVO-2G and BIR-1G Using EPMA, ID-TIMS, ID-ICP-MS and LA-ICP-MS
+    type: article-journal
+    URL: https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1751-908X.2005.tb00901.x
+    volume: "29"

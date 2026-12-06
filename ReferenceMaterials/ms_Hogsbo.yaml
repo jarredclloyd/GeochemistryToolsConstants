@@ -1,16 +1,21 @@
-# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
 #
-# SPDX-License-Identifier: MPL-2.0
-refmatID: MsHogsbo
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemistryReferenceMaterials.schema.json
+
+schema: GeochemistryReferenceMaterial
+schema_version: 1.0.0
+
+id: ms_Hogsbo
 IGSN:
 name: Högsbo muscovite
 description: Muscovite from the Högsbo pegmatite quarry, Gothenburg, Sweden
 material: mica
 aliases: [Högsbo-Ms, Högsbo, Hogbso, HogsboMs]
 notes: Used as a reference material for Rb-Sr geochronology; isochronous
-references: [HogmalmEtAl2017 doi.org/10.1039/c6ja00362a]
-elemental_concentrations:
-isotopic_abundances:
+
 isotopic_ratios:
   Sr87Sr86i:
     isotope1: Sr87
@@ -24,8 +29,160 @@ isotopic_ratios:
     value: 1.38889
     uncertainty: 0.00019
     ratio_type: atomic
+
 age_data:
   RbSr:
     value: 1029
     uncertainty: 1.7
-    units: Ma
+    units:
+      unitful: Ma
+      machine: Ma
+
+references:
+  HogmalmEtAl2017:
+    id: HogmalmEtAl2017
+    author:
+      - family: Hogmalm
+        given: K. Johan
+      - family: Zack
+        given: Thomas
+      - family: Karlsson
+        given: Andreas K.-O.
+      - family: Sjöqvist
+        given: Axel S. L.
+      - family: Garbe-Schönberg
+        given: Dieter
+    citation-key: HogmalmEtAl2017
+    container-title: Journal of Analytical Atomic Spectrometry
+    container-title-short: J. Anal. At. Spectrom.
+    DOI: 10.1039/c6ja00362a
+    ISSN: 0267-9477 1364-5544
+    issue: "2"
+    issued:
+      - year: 2017
+    language: en
+    note:
+    page: 305–313
+    title: "In situ Rb–Sr and K–Ca dating by LA-ICP-MS/MS: an evaluation of N~2~O and SF~6~ as reaction gases"
+    type: article-journal
+    volume: "32"
+
+  OlierookEtAl2026:
+    id: OlierookEtAl2026
+    author:
+      - family: Olierook
+        given: Hugo K. H.
+      - family: Ribeiro
+        given: Bruno V.
+      - family: Liebmann
+        given: Janne
+      - family: Rankenburg
+        given: Kai
+      - family: Jourdan
+        given: Fred
+      - family: Redaa
+        given: Ahmad
+      - family: Lloyd
+        given: Jarred Cain
+      - family: Belgrano
+        given: Thomas M.
+      - family: Corella Santa Cruz
+        given: Carlos R.
+      - family: Jegal
+        given: Yujin
+      - family: Mercadier
+        given: Julien
+      - family: Zimmermann
+        given: Catherine
+      - family: Yu
+        given: Jie
+      - family: Zametzer
+        given: Andreas
+      - family: Kirkland
+        given: Christopher L.
+      - family: Gilbert
+        given: Sarah E.
+      - family: Storey
+        given: Craig D.
+      - family: Doucet
+        given: Luc S.
+      - family: Jones
+        given: Isabelle
+      - family: Stokes
+        given: Louisa
+      - family: Zack
+        given: Thomas
+      - family: Rösel
+        given: Delia
+      - family: Fougerouse
+        given: Denis
+      - family: Kaempf
+        given: Jonas
+      - family: Datta
+        given: Priyanjan
+      - family: Hameed
+        given: Hijas
+      - family: Evans
+        given: Noreen J.
+      - family: Roberts
+        given: Malcolm P.
+      - family: Farkas
+        given: Juraj
+      - family: Glorie
+        given: Stijn
+      - family: Mayers
+        given: Celia
+      - family: Frew
+        given: R. Adam
+      - family: Al Odeh
+        given: Sarah
+      - family: Roche
+        given: Chloe E.
+      - family: Chiaradia
+        given: Massimo
+      - family: Cruz-Uribe
+        given: Alicia M.
+      - family: Collins
+        given: Alan S.
+      - family: Karlsson
+        given: Andreas
+      - family: Shantha Kumara
+        given: Anusha
+    citation-key: OlierookEtAl2026
+    container-title: Geostandards and Geoanalytical Research
+    container-title-short: Geostand. Geoanalytical Res.
+    DOI: 10.1111/ggr.70061
+    ISSN: 1751-908X
+    issued:
+      - year: 2026
+    language: en
+    source: Wiley Online Library
+    title: Appraisal of Six Natural Mica Reference Materials for In Situ Rb-Sr Geochronology
+    type: article-journal
+    URL: https://onlinelibrary.wiley.com/doi/abs/10.1111/ggr.70061
+
+  RomerSmeds1996:
+    id: RomerSmeds1996
+    author:
+      - family: Romer
+        given: Rolf L.
+      - family: Smeds
+        given: Sten-Anders
+    citation-key: RomerSmeds1996
+    container-title: Precambrian Research
+    container-title-short: Precambrian Res.
+    DOI: 10.1016/0301-9268(95)00023-2
+    ISSN: 0301-9268
+    issue: "1"
+    issued:
+      - year: 1996
+        month: 1
+        day: 1
+    language: en
+    note:
+    page: 15–30
+    source: ScienceDirect
+    title: U–Pb columbite ages of pegmatites from Sveconorwegian terranes in southwestern Sweden
+    type: article-journal
+    URL: https://www.sciencedirect.com/science/article/pii/0301926895000232
+    volume: "76"

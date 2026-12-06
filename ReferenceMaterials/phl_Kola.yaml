@@ -1,19 +1,21 @@
-# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
 #
-# SPDX-License-Identifier: MPL-2.0
-refmatID: BtKola
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemistryReferenceMaterials.schema.json
+
+schema: GeochemistryReferenceMaterial
+schema_version: 1.0.0
+
+id: phl_Kola
 IGSN:
 name: Kola biotite
 description: Biotite assumed to be from the Kovdor massif, Kola Peninsula
 material: mica
 aliases: [Kola, KolaBt, KolaPhl, PhlKola]
 notes: Used as the matrix correction material or as an accuracy check reference material for Rb-Sr geochronology; isochronous; expected age from apatite, baddeleyite, and Rb-Sr mineral ages of olivinite and pyroxenite; isochronous
-references: [
-    AmelinZaitsev2002 doi.org/10.1016/S0016-7037(02)00831-1
-    ThomsonEtAl2012 doi.org/10.1029/2011GC003928,
-  ]
-elemental_concentrations:
-isotopic_abundances:
+
 isotopic_ratios:
   Sr87Sr86i:
     isotope1: Sr87
@@ -27,8 +29,105 @@ isotopic_ratios:
     value: 1.4211
     uncertainty: 0.0018
     ratio_type: atomic
+
 age_data:
   RbSr:
     value: 378
     uncertainty: 1.5
-    units: Ma
+    units:
+      unitful: Ma
+      machine: Ma
+
+references:
+  AmelinZaitsev2002:
+    id: AmelinZaitsev2002
+    author:
+      - family: Amelin
+        given: Yuri
+      - family: Zaitsev
+        given: Anatoly N
+    citation-key: AmelinZaitsev2002
+    container-title: Geochimica et Cosmochimica Acta
+    container-title-short: Geochim. Cosmochim. Acta
+    DOI: 10.1016/S0016-7037(02)00831-1
+    ISSN: 0016-7037
+    issue: "13"
+    issued:
+      - year: 2002
+        month: 7
+    language: en
+    note:
+    page: 2399–2419
+    title: "Precise geochronology of phoscorites and carbonatites:"
+    type: article-journal
+    volume: "66"
+
+  Bayanova2006:
+    id: Bayanova2006
+    author:
+      - family: Bayanova
+        given: T. B.
+    citation-key: Bayanova2006
+    container-title: Petrology
+    DOI: 10.1134/s0869591106020032
+    ISSN: 0869-5911 1556-2085
+    issue: "2"
+    issued:
+      - year: 2006
+    note:
+    page: 187–200
+    title: "Baddeleyite: A promising geochronometer for alkaline and basic magmatism"
+    type: article-journal
+    volume: "14"
+
+  GilbertEtAl2026:
+    id: GilbertEtAl2026
+    author:
+      - family: Gilbert
+        given: Sarah E.
+      - family: Glorie
+        given: Stijn
+      - family: Lloyd
+        given: Jarred C.
+    citation-key: GilbertEtAl2026
+    container-title: Geochronology
+    DOI: 10.5194/gchron-8-661-2026
+    ISSN: 2628-3697
+    issue: "4"
+    issued:
+      - year: 2026
+        month: 10
+        day: 22
+    language: en
+    note:
+    page: 661–678
+    publisher: Copernicus GmbH
+    source: Copernicus Online Journals
+    title: Coupled K–Ca and Rb–Sr dating by LA-ICP-MS/MS – reaction gas optimisation and geological applications
+    type: article-journal
+    URL: https://gchron.copernicus.org/articles/8/661/2026/
+    volume: "8"
+
+  Krasnova2001:
+    id: Krasnova2001
+    author:
+      - family: Krasnova
+        given: Natal’ya I.
+    citation-key: Krasnova2001
+    container-title: Canadian Mineralogist
+    container-title-short: Can. Mineral.
+    DOI: 10.2113/gscanmin.39.1.33
+    ISSN: 0008-4476
+    issue: "1"
+    issued:
+      - year: 2001
+        month: 2
+        day: 1
+    language: en
+    note:
+    page: 33–44
+    source: Silverchair
+    title: The Kovdor Phlogopite Deposit, Kola Peninsula, Russia
+    type: article-journal
+    URL: https://doi.org/10.2113/gscanmin.39.1.33
+    volume: "39"

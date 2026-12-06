@@ -1,92 +1,137 @@
-# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
 #
-# SPDX-License-Identifier: MPL-2.0
-refmatID: PlnG17560
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemistryReferenceMaterials.schema.json
+
+schema: GeochemistryReferenceMaterial
+schema_version: 1.0.0
+
+id: pln_G17560
 IGSN:
 name: G17560
 description: High rubidium mica (polylithionite) from Itinga, Minas Gerais, Brazil. From Lithium-pegmatite, sample provided by the South Australian Museum.
 material: mica
 aliases: [G17560STD, G17560, STDG17560, G17560lep]
 notes:
-references:
+
 elemental_concentrations:
   Li:
     value: 23332.532
     uncertainty: 151.96
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Be:
     value: 27.2
     uncertainty: 0.515
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   B:
     value: 126.7
     uncertainty: 8.75
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Na:
     value: 2601.10
     uncertainty: 51.72
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Al:
     value: 143463.992
     uncertainty: 346.1465
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Si:
     value: 229556.79
     uncertainty: 431.88
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   P:
     value: 110.15
     uncertainty: 1.085
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   K:
     value: 82117.04 # LAICPMS:83055.691
     uncertainty: 279.8665 # LAICPMS:814.103
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ti:
     value: 42.0
     uncertainty: 0.66
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Mn:
     value: 2081.378
     uncertainty: 21.108
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Rb:
     value: 16211.09 # EPMA:16187.94
     uncertainty: 14.7986 # EPMA:231.42
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Sr:
     value: 31.12
     uncertainty: 0.043
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Cs:
     value: 2349.38
     uncertainty: 100.92
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ta:
     value: 124.48
     uncertainty: 4.565
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   W:
     value: 101.3
     uncertainty: 7.1
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   F:
     value: 65592.79
     uncertainty: 470.5757
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
+
 isotopic_abundances:
   Sr88:
     value: 0.00995
     uncertainty: 0.00032
+    abundance_type: atomic
   Sr87:
     value: 0.98879
     uncertainty: 0.00036
+    abundance_type: atomic
   Sr86:
     value: 0.001188
     uncertainty: 4.5e-5
+    abundance_type: atomic
   Sr84:
     value: 6.75e-5
     uncertainty: 3.2e-6
+    abundance_type: atomic
+
 isotopic_ratios:
   Rb87Sr87:
     isotope1: Rb87
@@ -94,8 +139,53 @@ isotopic_ratios:
     value: 145.07
     uncertainty: 0.1736 # 2.142 - including all known systematic sources of uncertainty
     ratio_type: atomic
+
 age_data:
   RbSr:
     value: 491.66
     uncertainty: 0.586 # 7.405 - including all known systematic sources of uncertainty
-    units: Ma
+    units:
+      unitful: Ma
+      machine: Ma
+
+references:
+  LloydEtAlInPrep:
+    id: LloydEtAlInPrep
+    author:
+      - family: Lloyd
+        given: Jarred C.
+      - family: Spandler
+        given: Carl
+      - family: Gilbert
+        given: Sarah E.
+    citation-key: LloydEtAlInPrep
+    title: "Orientation dependence and long-term reproducibility of Rb--Sr LA-ICP-MS geochronology in micas: A five-year assessment of reference materials"
+    type: preprint
+
+  GilbertEtAl2026:
+    id: GilbertEtAl2026
+    author:
+      - family: Gilbert
+        given: Sarah E.
+      - family: Glorie
+        given: Stijn
+      - family: Lloyd
+        given: Jarred C.
+    citation-key: GilbertEtAl2026
+    container-title: Geochronology
+    DOI: 10.5194/gchron-8-661-2026
+    ISSN: 2628-3697
+    issue: "4"
+    issued:
+      - year: 2026
+        month: 10
+        day: 22
+    language: en
+    note:
+    page: 661–678
+    publisher: Copernicus GmbH
+    source: Copernicus Online Journals
+    title: Coupled K–Ca and Rb–Sr dating by LA-ICP-MS/MS – reaction gas optimisation and geological applications
+    type: article-journal
+    URL: https://gchron.copernicus.org/articles/8/661/2026/
+    volume: "8"

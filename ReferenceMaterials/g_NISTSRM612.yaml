@@ -1,283 +1,419 @@
-# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
 #
-# SPDX-License-Identifier: MPL-2.0
-refmatID: gNISTSRM612
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemistryReferenceMaterials.schema.json
+
+schema: GeochemistryReferenceMaterial
+schema_version: 1.0.0
+
+id: g_NISTSRM612
 IGSN:
 name: NIST SRM 612
 description: Calibration glass manufactured by Corning Glass Works in conjunction with the American Society for Testing and Materials and the National Institute of Standards and Technology (NIST, formerly National Bureau of Standards [NBS]) in 1971
 material: glass
 aliases: [NIST612, NIST 612, NIST SRM 612]
 notes:
-references:
-  [
-    Kane1998 doi-10.1111/j.1751-908X.1998.tb00541.x,
-    JochumEtAl2011 doi-10.1111/j.1751-908X.2011.00120.x,
-  ]
+
 elemental_concentrations:
   Ag:
     value: 22.0
     uncertainty: 0.3
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Al:
     value: 11167
     uncertainty: 0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   As:
     value: 35.7
     uncertainty: 5.5
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Au:
     value: 4.77
     uncertainty: 0.31
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   B:
     value: 34.3
     uncertainty: 1.7
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ba:
     value: 39.3
     uncertainty: 0.9
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Be:
     value: 37.5
     uncertainty: 1.5
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Bi:
     value: 30.2
     uncertainty: 2.3
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ca:
     value: 85002
     uncertainty: 0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Cd:
     value: 28.1
     uncertainty: 1.1
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ce:
     value: 38.4
     uncertainty: 0.7
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Cl:
     value: 142.0
     uncertainty: 58.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Co:
     value: 35.5
     uncertainty: 1.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Cr:
     value: 36.4
     uncertainty: 1.5
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Cs:
     value: 42.7
     uncertainty: 1.8
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Cu:
     value: 37.8
     uncertainty: 1.5
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Dy:
     value: 35.5
     uncertainty: 0.7
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Er:
     value: 38.0
     uncertainty: 0.9
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Eu:
     value: 35.6
     uncertainty: 0.8
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   F:
     value: 80.0
     uncertainty: 89.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Fe:
     value: 51.0
     uncertainty: 2.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ga:
     value: 36.9
     uncertainty: 1.5
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Gd:
     value: 37.3
     uncertainty: 0.9
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ge:
     value: 36.1
     uncertainty: 3.8
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Hf:
     value: 36.7
     uncertainty: 1.2
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ho:
     value: 38.3
     uncertainty: 0.8
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   In:
     value: 38.9
     uncertainty: 2.1
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   K:
     value: 62.3
     uncertainty: 2.4
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   La:
     value: 36.0
     uncertainty: 0.7
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Li:
     value: 40.2
     uncertainty: 1.3
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Lu:
     value: 37.0
     uncertainty: 0.9
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Mg:
     value: 68.0
     uncertainty: 5.1
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Mn:
     value: 38.7
     uncertainty: 0.9
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Mo:
     value: 37.4
     uncertainty: 1.5
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Na:
     value: 103858
     uncertainty: 0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Nb:
     value: 38.9
     uncertainty: 2.1
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Nd:
     value: 35.5
     uncertainty: 0.7
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ni:
     value: 38.8
     uncertainty: 0.2
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   P:
     value: 46.6
     uncertainty: 6.9
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Pb:
     value: 38.57
     uncertainty: 0.2
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Pd:
     value: 1.05
     uncertainty: 0.1
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Pr:
     value: 37.9
     uncertainty: 1.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Pt:
     value: 2.51
     uncertainty: 0.1
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Rb:
     value: 31.4
     uncertainty: 0.4
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Re:
     value: 6.63
     uncertainty: 0.61
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Rh:
     value: 0.91
     uncertainty: 0.02
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   S:
     value: 377.0
     uncertainty: 70.0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Sb:
     value: 34.7
     uncertainty: 1.8
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Sc:
     value: 39.9
     uncertainty: 2.5
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Si:
     value: 336061
     uncertainty: 0
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Sm:
     value: 37.7
     uncertainty: 0.8
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Sn:
     value: 38.6
     uncertainty: 1.3
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Sr:
     value: 78.4
     uncertainty: 0.2
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ta:
     value: 37.6
     uncertainty: 1.9
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Tb:
     value: 37.6
     uncertainty: 1.1
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Th:
     value: 37.79
     uncertainty: 0.08
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Ti:
     value: 44.0
     uncertainty: 2.3
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Tl:
     value: 14.9
     uncertainty: 0.5
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Tm:
     value: 36.8
     uncertainty: 0.6
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   U:
     value: 37.38
     uncertainty: 0.08
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   V:
     value: 38.8
     uncertainty: 1.2
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   W:
     value: 38.0
     uncertainty: 1.1
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Y:
     value: 38.3
     uncertainty: 1.4
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Yb:
     value: 39.2
     uncertainty: 0.9
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Zn:
     value: 39.1
     uncertainty: 1.7
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
   Zr:
     value: 37.9
     uncertainty: 1.2
-    units: μg/g
+    units:
+      unitful: μg/g
+      machine: ug/g
+
 isotopic_abundances:
   Pb204:
     value: 0.014162
@@ -307,6 +443,7 @@ isotopic_abundances:
     value: 0.99274
     uncertainty: 0.000016
     abundance_type: atomic
+
 isotopic_ratios:
   11B10B:
     isotope1: B11
@@ -386,8 +523,112 @@ isotopic_ratios:
     value: 1.159
     uncertainty: 0
     ratio_type: atomic
+
 age_data:
   manufacture:
     value: 1971
     uncertainty: 0
-    units: yr
+    units:
+      unitful: yr
+      machine: yr
+
+references:
+  JochumEtAl2011:
+    id: JochumEtAl2011
+    author:
+      - family: Jochum
+        given: Klaus Peter
+      - family: Weis
+        given: Ulrike
+      - family: Stoll
+        given: Brigitte
+      - family: Kuzmin
+        given: Dmitry
+      - family: Yang
+        given: Qichao
+      - family: Raczek
+        given: Ingrid
+      - family: Jacob
+        given: Dorrit E.
+      - family: Stracke
+        given: Andreas
+      - family: Birbaum
+        given: Karin
+      - family: Frick
+        given: Daniel A.
+      - family: Günther
+        given: Detlef
+      - family: Enzweiler
+        given: Jacinta
+    citation-key: JochumEtAl2011
+    container-title: Geostandards and Geoanalytical Research
+    container-title-short: Geostand. Geoanalytical Res.
+    DOI: 10.1111/j.1751-908X.2011.00120.x
+    ISSN: 1639-4488
+    issue: "4"
+    issued:
+      - year: 2011
+        month: 12
+        day: 1
+    language: en-US
+    note: "Citations: 1729 (Crossref) [2026-02-01]\nCitations: 1778 (SemanticScholar) [2026-02-01]"
+    page: 397–429
+    title: Determination of Reference Values for NIST SRM 610–617 Glasses Following ISO Guidelines
+    type: article-journal
+    volume: "35"
+
+  Kane1998:
+    id: Kane1998
+    accessed:
+      - year: 2025
+        month: 7
+        day: 17
+    author:
+      - family: Kane
+        given: Jean S.
+    citation-key: Kane1998
+    container-title: Geostandards Newsletter
+    container-title-short: Geostand. Newsl.
+    DOI: 10.1111/j.1751-908X.1998.tb00541.x
+    ISSN: 1751-908X
+    issue: "1"
+    issued:
+      - year: 1998
+    language: en
+    note:
+    page: 7–13
+    source: Wiley Online Library
+    title: A history of the development and certification of NIST glass SRMs 610-617
+    type: article-journal
+    URL: https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1751-908X.1998.tb00541.x
+    volume: "22"
+
+  WoodheadHergt2001:
+    id: WoodheadHergt2001
+    accessed:
+      - year: 2023
+        month: 10
+        day: 24
+    author:
+      - family: Woodhead
+        given: Jon D.
+      - family: Hergt
+        given: Janet M.
+    citation-key: WoodheadHergt2001
+    container-title: Geostandards Newsletter
+    container-title-short: Geostand. Newsl.
+    DOI: 10.1111/j.1751-908X.2001.tb00601.x
+    ISSN: 1751-908X
+    issue: 2–3
+    issued:
+      - year: 2001
+        month: 12
+    language: en
+    note:
+    page: 261–266
+    source: Wiley Online Library
+    title: "Strontium, Neodymium and Lead Isotope Analyses of NIST Glass Certified Reference Materials: SRM 610, 612, 614"
+    title-short: Strontium, Neodymium and Lead Isotope Analyses of NIST Glass Certified Reference Materials
+    type: article-journal
+    URL: https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1751-908X.2001.tb00601.x
+    volume: "25"

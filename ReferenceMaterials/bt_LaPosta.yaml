@@ -1,16 +1,23 @@
-# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
 #
-# SPDX-License-Identifier: MPL-2.0
-refmatID: BtLaPosta
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemistryReferenceMaterials.schema.json
+
+schema: GeochemistryReferenceMaterial
+schema_version: 1.0.0
+
+id: bt_LaPosta
 IGSN:
 name: La Posta biotite
 description: Biotite from the La Posta biotite intrusion, Peninsular Ranges batholiths, California
 material: mica
 aliases: [LaPosta, La Posta, La Posta Bt, LaPostaBt]
-notes: Used as the matrix correction material or as an accuracy check reference material for Rb-Sr geochronology; isochronous.
-references: [OlierookEtAl2026 doi.org/10.1111/ggr.70061]
-elemental_concentrations:
-isotopic_abundances:
+notes:
+  - Used as the matrix correction material or as an accuracy check reference material for Rb-Sr geochronology;
+  - isochronous
+
 isotopic_ratios:
   Sr87Sr86i:
     isotope1: Sr87
@@ -22,4 +29,101 @@ age_data:
   RbSr:
     value: 91.30
     uncertainty: 0.25
-    units: Ma
+    units:
+      unitful: Ma
+      machine: Ma
+
+references:
+  OlierookEtAl2026:
+    id: OlierookEtAl2026
+    author:
+      - family: Olierook
+        given: Hugo K. H.
+      - family: Ribeiro
+        given: Bruno V.
+      - family: Liebmann
+        given: Janne
+      - family: Rankenburg
+        given: Kai
+      - family: Jourdan
+        given: Fred
+      - family: Redaa
+        given: Ahmad
+      - family: Lloyd
+        given: Jarred Cain
+      - family: Belgrano
+        given: Thomas M.
+      - family: Corella Santa Cruz
+        given: Carlos R.
+      - family: Jegal
+        given: Yujin
+      - family: Mercadier
+        given: Julien
+      - family: Zimmermann
+        given: Catherine
+      - family: Yu
+        given: Jie
+      - family: Zametzer
+        given: Andreas
+      - family: Kirkland
+        given: Christopher L.
+      - family: Gilbert
+        given: Sarah E.
+      - family: Storey
+        given: Craig D.
+      - family: Doucet
+        given: Luc S.
+      - family: Jones
+        given: Isabelle
+      - family: Stokes
+        given: Louisa
+      - family: Zack
+        given: Thomas
+      - family: Rösel
+        given: Delia
+      - family: Fougerouse
+        given: Denis
+      - family: Kaempf
+        given: Jonas
+      - family: Datta
+        given: Priyanjan
+      - family: Hameed
+        given: Hijas
+      - family: Evans
+        given: Noreen J.
+      - family: Roberts
+        given: Malcolm P.
+      - family: Farkas
+        given: Juraj
+      - family: Glorie
+        given: Stijn
+      - family: Mayers
+        given: Celia
+      - family: Frew
+        given: R. Adam
+      - family: Al Odeh
+        given: Sarah
+      - family: Roche
+        given: Chloe E.
+      - family: Chiaradia
+        given: Massimo
+      - family: Cruz-Uribe
+        given: Alicia M.
+      - family: Collins
+        given: Alan S.
+      - family: Karlsson
+        given: Andreas
+      - family: Shantha Kumara
+        given: Anusha
+    citation-key: OlierookEtAl2026
+    container-title: Geostandards and Geoanalytical Research
+    container-title-short: Geostand. Geoanalytical Res.
+    DOI: 10.1111/ggr.70061
+    ISSN: 1751-908X
+    issued:
+      - year: 2026
+    language: en
+    source: Wiley Online Library
+    title: Appraisal of Six Natural Mica Reference Materials for In Situ Rb-Sr Geochronology
+    type: article-journal
+    URL: https://onlinelibrary.wiley.com/doi/abs/10.1111/ggr.70061

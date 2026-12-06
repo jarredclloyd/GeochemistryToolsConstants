@@ -1,21 +1,23 @@
-# SPDX-FileCopyrightText: Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com
+# SPDX-FileCopyrightText: Copyright © 2026 Jarred C. Lloyd
+# SPDX-FileContributor: Jarred C. Lloyd <83tqjge4e@mozmail.com>
 #
-# SPDX-License-Identifier: MPL-2.0
-refmatID: pnpMicaMg
+# SPDX-License-Identifier: CC-BY-4.0
+
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemistryReferenceMaterials.schema.json
+
+schema: GeochemistryReferenceMaterial
+schema_version: 1.0.0
+
+id: pnp_MicaMg
 IGSN:
 name: Mica-Mg
 description: Nano-particulate pressed powder pellet of CRPG Mica-Mg
 material: Nano-particulate pressed powder pellet
 aliases: [MicaMg, MicaMg-NP, Mica-Mg, Mica-Mg-NP, Mica Mg]
-notes: Used as a reference material for Rb-Sr geochronology; is homogenous at nanogram scale
-references:
-  [
-    Govindaraju1995 doi.org/10.1111/j.1751-908X.1995.tb00164.x,
-    HogmalmEtAl2017 doi.org/10.1039/c6ja00362a,
-    RedaaEtAl2021 doi.org/10.1039/d0ja00299b,
-  ]
-elemental_concentrations:
-isotopic_abundances:
+notes:
+  - Used as a reference material for Rb-Sr geochronology
+  - homogenous at nanogram scale
+
 isotopic_ratios:
   Sr87Sr86:
     isotope1: Sr87
@@ -39,4 +41,196 @@ age_data:
   RbSr:
     value: 519.4
     uncertainty: 6.5
-    units: Ma
+    units:
+      unitful: Ma
+      machine: Ma
+
+references:
+  Govindaraju1979:
+    id: Govindaraju1979
+    author:
+      - family: Govindaraju
+        given: K.
+    citation-key: Govindaraju1979
+    container-title: Geostandards Newsletter
+    container-title-short: Geostand. Newsl.
+    DOI: 10.1111/j.1751-908X.1979.tb00235.x
+    ISSN: 1751-908X
+    issue: "1"
+    issued:
+      - year: 1979
+    language: en
+    note:
+    page: 3–24
+    source: Wiley Online Library
+    title: "Report (1968–1978) on Two Mica Reference Samples: Biotite Mica-Fe and Phlogopite Mica-Mg"
+    title-short: Report (1968–1978) on Two Mica Reference Samples
+    type: article-journal
+    URL: https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1751-908X.1979.tb00235.x
+    volume: "3"
+
+  Govindaraju1994:
+    id: Govindaraju1994
+    author:
+      - family: Govindaraju
+        given: K.
+    citation-key: Govindaraju1994
+    container-title: Geostandards Newsletter
+    container-title-short: Geostand. Newsl.
+    DOI: 10.1046/j.1365-2494.1998.53202081.x-i1
+    ISSN: 1751-908X
+    issue: S1
+    issued:
+      - year: 1994
+    language: en
+    note:
+    page: 1–158
+    source: Wiley Online Library
+    title: 1994 Compilation of Working Values and Sample Description for 383 Geostandards
+    type: article-journal
+    URL: https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1365-2494.1998.53202081.x-i1
+    volume: "18"
+
+  Govindaraju1995:
+    id: Govindaraju1995
+    author:
+      - family: Govindaraju
+        given: K.
+    citation-key: Govindaraju1995
+    container-title: Geostandards Newsletter
+    container-title-short: Geostand. Newsl.
+    DOI: 10.1111/j.1751-908X.1995.tb00164.x
+    ISSN: 0150-5505
+    issue: s1
+    issued:
+      - year: 1995
+        month: 7
+        day: 1
+    language: es
+    note:
+    page: 1–32
+    title: 1995 Working Values with Confidence Limits for Twenty-Six CRPG, ARNT and IWG-GIT Geostandards
+    type: article-journal
+    volume: "19"
+
+  HogmalmEtAl2017:
+    id: HogmalmEtAl2017
+    author:
+      - family: Hogmalm
+        given: K. Johan
+      - family: Zack
+        given: Thomas
+      - family: Karlsson
+        given: Andreas K.-O.
+      - family: Sjöqvist
+        given: Axel S. L.
+      - family: Garbe-Schönberg
+        given: Dieter
+    citation-key: HogmalmEtAl2017
+    container-title: Journal of Analytical Atomic Spectrometry
+    container-title-short: J. Anal. At. Spectrom.
+    DOI: 10.1039/c6ja00362a
+    ISSN: 0267-9477 1364-5544
+    issue: "2"
+    issued:
+      - year: 2017
+    language: en
+    note:
+    page: 305–313
+    title: "In situ Rb–Sr and K–Ca dating by LA-ICP-MS/MS: an evaluation of N~2~O and SF~6~ as reaction gases"
+    type: article-journal
+    volume: "32"
+
+  OlierookEtAl2026:
+    id: OlierookEtAl2026
+    author:
+      - family: Olierook
+        given: Hugo K. H.
+      - family: Ribeiro
+        given: Bruno V.
+      - family: Liebmann
+        given: Janne
+      - family: Rankenburg
+        given: Kai
+      - family: Jourdan
+        given: Fred
+      - family: Redaa
+        given: Ahmad
+      - family: Lloyd
+        given: Jarred Cain
+      - family: Belgrano
+        given: Thomas M.
+      - family: Corella Santa Cruz
+        given: Carlos R.
+      - family: Jegal
+        given: Yujin
+      - family: Mercadier
+        given: Julien
+      - family: Zimmermann
+        given: Catherine
+      - family: Yu
+        given: Jie
+      - family: Zametzer
+        given: Andreas
+      - family: Kirkland
+        given: Christopher L.
+      - family: Gilbert
+        given: Sarah E.
+      - family: Storey
+        given: Craig D.
+      - family: Doucet
+        given: Luc S.
+      - family: Jones
+        given: Isabelle
+      - family: Stokes
+        given: Louisa
+      - family: Zack
+        given: Thomas
+      - family: Rösel
+        given: Delia
+      - family: Fougerouse
+        given: Denis
+      - family: Kaempf
+        given: Jonas
+      - family: Datta
+        given: Priyanjan
+      - family: Hameed
+        given: Hijas
+      - family: Evans
+        given: Noreen J.
+      - family: Roberts
+        given: Malcolm P.
+      - family: Farkas
+        given: Juraj
+      - family: Glorie
+        given: Stijn
+      - family: Mayers
+        given: Celia
+      - family: Frew
+        given: R. Adam
+      - family: Al Odeh
+        given: Sarah
+      - family: Roche
+        given: Chloe E.
+      - family: Chiaradia
+        given: Massimo
+      - family: Cruz-Uribe
+        given: Alicia M.
+      - family: Collins
+        given: Alan S.
+      - family: Karlsson
+        given: Andreas
+      - family: Shantha Kumara
+        given: Anusha
+    citation-key: OlierookEtAl2026
+    container-title: Geostandards and Geoanalytical Research
+    container-title-short: Geostand. Geoanalytical Res.
+    DOI: 10.1111/ggr.70061
+    ISSN: 1751-908X
+    issued:
+      - year: 2026
+    language: en
+    source: Wiley Online Library
+    title: Appraisal of Six Natural Mica Reference Materials for In Situ Rb-Sr Geochronology
+    type: article-journal
+    URL: https://onlinelibrary.wiley.com/doi/abs/10.1111/ggr.70061
