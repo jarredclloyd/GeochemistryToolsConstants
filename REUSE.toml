@@ -1,6 +1,6 @@
 version = 1
 
 [[annotations]]
-path = [".github/**", ".gitignore", "**/checksums.sha256", ".gitattributes"]
+path = [".github/**", ".gitignore", "**/checksums.sha256", ".gitattributes", "Schemas/*.json"]
 SPDX-FileCopyrightText = "Copyright © 2026 Jarred C Lloyd 83tqjge4e@mozmail.com"
-SPDX-License-Identifier = "MPL-2.0"
+SPDX-License-Identifier = "CC-BY-4.0"

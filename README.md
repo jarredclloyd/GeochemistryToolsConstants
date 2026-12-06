@@ -5,29 +5,34 @@ SPDX-License-Identifier: CC-BY-4.0 -->
 
 # GeochemistryToolsConstants
 
-A repository holding curated definitions and reference values used in geochemical and geochronological analysis.
+A repository of curated, machine-readable definitions and reference values for geochemical and geochronological analysis.
 
-This package provides standardized constants, reference materials, and radionuclide definitions to support consistent, reproducible workflows in geochemistry.
+## Purpose
+
+Standardised constants to support consistent, reproducible workflows in geochemistry.
 
 ## Scope
 
-This repository includes:
+| Category            | Description                                                   |
+| ------------------- | ------------------------------------------------------------- |
+| Reference Values    | Normalization standards (e.g., chondrites, primitive mantle)  |
+| Radionuclides       | Decay chain data for geochronology                            |
+| Reference Materials | Calibration standards (e.g., NIST glasses, mineral separates) |
 
-- Geochemical reference values
-- Geologically relevant radionuclides
-- Reference materials used in analytical geochemistry
+## Uncertainty Convention
 
-### Uncertainty Convention
+All uncertainties are reported at a coverage factor of **k = 1** (1 standard deviation, 1σ) with units where appropriate.
 
-All uncertainties are reported at a coverage factor of **k = 1** (1 standard deviation, 1σ).
-
-This means values are provided as:
-
+```YAML
+  Al:
+    value: 10797
+    uncertainty: 0
+    units:
+      unitful: μg/g
+      machine: ug/g
 ```
-value ± uncertainty
-```
 
-where the uncertainty corresponds to one standard deviation of the measurement or accepted value.
+This means values are provided as $x ± u$ where the uncertainty corresponds to one standard deviation of the measurement or accepted value.
 
 ## Intended Use
 
@@ -35,7 +40,7 @@ These constants are intended for use in geochemical calculations such as:
 
 - Isotope ratio reporting
 - Age calculations
-- Normalization
+- Normalisation
 - Calibration checks
 - Reference material comparison
 - Data reduction pipelines
@@ -44,11 +49,10 @@ These constants are intended for use in geochemical calculations such as:
 
 ```
 .
-├── LICENSES
-├── Radionuclides
-├── ReferenceMaterials
-├── ReferenceValues
-└── Schemas
+├── GeochemicalReservoirs/  # Normalisation values
+├── Radionuclides/          # Radionuclide definitions
+├── ReferenceMaterials/     # Analytical standards
+└── Schemas/                # JSON Schema definitions
 ```
 
 ## Contributions
@@ -67,4 +71,4 @@ Please ensure:
 
 Licensed under the **CC-BY-4.0** license.
 
-See `LICENSE` for details.
+See `/LICENSES` for details.
