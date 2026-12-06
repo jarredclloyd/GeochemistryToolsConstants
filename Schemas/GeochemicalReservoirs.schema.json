@@ -1,0 +1,244 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemicalReservoirs.schema.json",
+    "title": "Geochemical Reservoirs Schema",
+    "description": "Machine-readable geochemical reference values (e.g., chondrites, primitive mantle) for normalization and comparison.",
+    "type": "object",
+    "required": [
+        "schema",
+        "schema_version",
+        "key",
+        "name",
+        "class",
+        "reference",
+        "elemental_concentrations"
+    ],
+    "properties": {
+        "schema": {
+            "const": "GeochemicalReservoirs"
+        },
+        "schema_version": {
+            "type": "string",
+            "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "key": {
+            "type": "string",
+            "pattern": "^[A-Z][A-Z0-9]*_[A-Za-z0-9_]+$",
+            "description": "Must start with uppercase reservoir initialism (no hyphens), followed by underscore and reference identifier. e.g., CI_PO2014, NMORB_GALE2013."
+        },
+        "name": {
+            "type": "string",
+            "minLength": 1
+        },
+        "class": {
+            "type": "string",
+            "description": "The classification or type of reference material (e.g., Primitive Mantle, Chondrite, MORB)."
+        },
+        "reference": {
+            "$ref": "#/$defs/reference"
+        },
+        "notes": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        },
+        "elemental_concentrations": {
+            "type": "object",
+            "minProperties": 1,
+            "patternProperties": {
+                "^[A-Z][a-z]?$": {
+                    "$ref": "#/$defs/elemental_concentration"
+                }
+            },
+            "additionalProperties": false
+        },
+        "isotopic_ratios": {
+            "type": "object",
+            "patternProperties": {
+                "^[A-Za-z0-9]+$": {
+                    "$ref": "#/$defs/isotopic_ratio"
+                }
+            },
+            "additionalProperties": false
+        }
+    },
+    "additionalProperties": false,
+    "$defs": {
+        "reference": {
+            "type": "object",
+            "required": [
+                "citation"
+            ],
+            "properties": {
+                "citation": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "author": {
+                    "type": "array",
+                    "items": {
+                        "oneOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "object",
+                                "properties": {
+                                    "family": {
+                                        "type": "string"
+                                    },
+                                    "given": {
+                                        "type": "string"
+                                    }
+                                },
+                                "additionalProperties": false
+                            }
+                        ]
+                    }
+                },
+                "title": {
+                    "type": "string"
+                },
+                "container-title": {
+                    "type": "string",
+                    "description": "Journal or publication name."
+                },
+                "year": {
+                    "type": "integer",
+                    "minimum": 1000,
+                    "maximum": 2100
+                },
+                "volume": {
+                    "type": [
+                        "string",
+                        "integer"
+                    ]
+                },
+                "issue": {
+                    "type": [
+                        "string",
+                        "integer"
+                    ]
+                },
+                "page": {
+                    "type": "string"
+                },
+                "DOI": {
+                    "type": "string"
+                },
+                "URL": {
+                    "type": "string",
+                    "format": "uri"
+                },
+                "notes": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            },
+            "additionalProperties": false
+        },
+        "unit": {
+            "type": "object",
+            "required": [
+                "unitful"
+            ],
+            "properties": {
+                "unitful": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Unitful.jl compatible string, e.g., 'μg/g', 'percent', 'ppm'."
+                },
+                "machine": {
+                    "type": "string",
+                    "description": "Standard machine-readable string for APIs/non-Julia systems, e.g., 'ug/g', 'wt%', 'ppm'."
+                }
+            },
+            "unevaluatedProperties": false
+        },
+        "quantity": {
+            "type": "object",
+            "required": [
+                "value",
+                "uncertainty"
+            ],
+            "properties": {
+                "value": {
+                    "type": "number"
+                },
+                "uncertainty": {
+                    "type": "number",
+                    "minimum": 0,
+                    "description": "Absolute uncertainty. Coverage factor (k) = 1."
+                },
+                "units": {
+                    "$ref": "#/$defs/unit"
+                },
+                "notes": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            },
+            "unevaluatedProperties": false
+        },
+        "elemental_concentration": {
+            "allOf": [
+                {
+                    "$ref": "#/$defs/quantity"
+                }
+            ],
+            "required": [
+                "units"
+            ],
+            "unevaluatedProperties": false
+        },
+        "isotopic_ratio": {
+            "type": "object",
+            "required": [
+                "isotope1",
+                "isotope2",
+                "value",
+                "uncertainty",
+                "ratio_type"
+            ],
+            "properties": {
+                "isotope1": {
+                    "type": "string",
+                    "pattern": "^[A-Z][a-z]?[0-9]+$"
+                },
+                "isotope2": {
+                    "type": "string",
+                    "pattern": "^[A-Z][a-z]?[0-9]+$"
+                },
+                "value": {
+                    "type": "number",
+                    "exclusiveMinimum": 0,
+                    "description": "Ratio value. Must be strictly greater than 0."
+                },
+                "uncertainty": {
+                    "type": "number",
+                    "minimum": 0,
+                    "description": "Absolute uncertainty. Coverage factor (k) = 1."
+                },
+                "ratio_type": {
+                    "type": "string",
+                    "enum": [
+                        "atomic",
+                        "mass"
+                    ]
+                },
+                "notes": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            },
+            "additionalProperties": false
+        }
+    }
+}
