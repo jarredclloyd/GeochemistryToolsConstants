@@ -153,47 +153,69 @@
         "reference": {
             "type": "object",
             "required": [
-                "citation"
+                "id",
+                "type",
+                "title"
             ],
             "properties": {
-                "citation": {
+                "id": {
                     "type": "string",
-                    "minLength": 1,
-                    "description": "Citation for the reference, with enough information to locate the source (e.g., author, year, title, journal, volume, pages)."
+                    "description": "Unique identifier for the reference."
                 },
-                "author": {
-                    "type": "array",
-                    "items": {
-                        "oneOf": [
-                            {
-                                "type": "string"
-                            },
-                            {
-                                "type": "object",
-                                "properties": {
-                                    "family": {
-                                        "type": "string"
-                                    },
-                                    "given": {
-                                        "type": "string"
-                                    }
-                                },
-                                "additionalProperties": false
-                            }
-                        ]
-                    }
+                "type": {
+                    "type": "string",
+                    "description": "CSL item type, e.g., 'article-journal', 'chapter'."
                 },
                 "title": {
                     "type": "string"
                 },
-                "container-title": {
-                    "type": "string",
-                    "description": "Journal or publication name."
+                "author": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "required": [
+                            "family"
+                        ],
+                        "properties": {
+                            "family": {
+                                "type": "string"
+                            },
+                            "given": {
+                                "type": "string"
+                            },
+                            "dropping-particle": {
+                                "type": "string"
+                            }
+                        },
+                        "additionalProperties": false
+                    }
                 },
-                "year": {
-                    "type": "integer",
-                    "minimum": 1000,
-                    "maximum": 2100
+                "editor": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "required": [
+                            "family"
+                        ],
+                        "properties": {
+                            "family": {
+                                "type": "string"
+                            },
+                            "given": {
+                                "type": "string"
+                            }
+                        },
+                        "additionalProperties": false
+                    }
+                },
+                "citation-key": {
+                    "type": "string"
+                },
+                "container-title": {
+                    "type": "string"
+                },
+                "container-title-short": {
+                    "type": "string"
                 },
                 "volume": {
                     "type": [
@@ -210,21 +232,83 @@
                 "page": {
                     "type": "string"
                 },
-                "doi": {
+                "issued": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "required": [
+                            "year"
+                        ],
+                        "properties": {
+                            "year": {
+                                "type": "integer"
+                            },
+                            "month": {
+                                "type": "integer"
+                            },
+                            "day": {
+                                "type": "integer"
+                            }
+                        },
+                        "additionalProperties": false
+                    }
+                },
+                "accessed": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "required": [
+                            "year"
+                        ],
+                        "properties": {
+                            "year": {
+                                "type": "integer"
+                            },
+                            "month": {
+                                "type": "integer"
+                            },
+                            "day": {
+                                "type": "integer"
+                            }
+                        },
+                        "additionalProperties": false
+                    }
+                },
+                "DOI": {
                     "type": "string"
                 },
                 "URL": {
-                    "type": "string",
-                    "format": "uri"
+                    "type": "string"
                 },
-                "notes": {
-                    "type": "array",
-                    "items": {
-                        "type": "string"
-                    }
+                "publisher": {
+                    "type": "string"
+                },
+                "publisher-place": {
+                    "type": "string"
+                },
+                "edition": {
+                    "type": [
+                        "string",
+                        "integer"
+                    ]
+                },
+                "ISBN": {
+                    "type": "string"
+                },
+                "ISSN": {
+                    "type": "string"
+                },
+                "language": {
+                    "type": "string"
+                },
+                "note": {
+                    "type": [
+                        "string",
+                        "null"
+                    ]
                 }
             },
-            "additionalProperties": false
+            "additionalProperties": true
         },
         "unit": {
             "type": "object",
