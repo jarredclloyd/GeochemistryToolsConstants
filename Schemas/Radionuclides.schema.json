@@ -8,11 +8,11 @@
         "schema",
         "schema_version",
         "key",
-        "classification",
-        "category",
+        "traits",
+        "longevity",
         "element",
         "mass_number",
-        "series",
+        "decay_chain",
         "adopted_decay_constant",
         "decays",
         "decay_constant",
@@ -31,10 +31,10 @@
             "pattern": "^[A-Z][a-z]?[0-9]+$",
             "description": "Canonical nuclide identifier, e.g. U238, Pb206."
         },
-        "classification": {
-            "$ref": "#/$defs/classification"
+        "traits": {
+            "$ref": "#/$defs/traits"
         },
-        "category": {
+        "longevity": {
             "type": "string",
             "enum": [
                 "long-lived",
@@ -52,7 +52,7 @@
             "type": "integer",
             "minimum": 1
         },
-        "series": {
+        "decay_chain": {
             "type": [
                 "string",
                 "null"
@@ -64,7 +64,8 @@
                 "neptunium237",
                 "none",
                 null
-            ]
+            ],
+            "description": "uranium238 (4n+2, Radium), uranium235 (4n+3, Actinium), thorium232 (4n), neptunium237 (4n+1, extinct primordial)."
         },
         "parent": {
             "type": [
@@ -75,7 +76,8 @@
         },
         "adopted_decay_constant": {
             "type": "string",
-            "pattern": "^[A-Za-z][A-Za-z0-9_]*$"
+            "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+            "description": "Key into decay_constant object."
         },
         "geochronology_systems": {
             "type": "array",
@@ -120,7 +122,7 @@
     },
     "additionalProperties": false,
     "$defs": {
-        "classification": {
+        "traits": {
             "type": "object",
             "required": [
                 "stable",
@@ -158,12 +160,66 @@
                 "citation"
             ],
             "properties": {
-                "doi": {
-                    "type": "string"
-                },
                 "citation": {
                     "type": "string",
-                    "minLength": 1
+                    "minLength": 1,
+                    "description": "Citation for the reference, with enough information to locate the source (e.g., author, year, title, journal, volume, pages)."
+                },
+                "author": {
+                    "type": "array",
+                    "items": {
+                        "oneOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "object",
+                                "properties": {
+                                    "family": {
+                                        "type": "string"
+                                    },
+                                    "given": {
+                                        "type": "string"
+                                    }
+                                },
+                                "additionalProperties": false
+                            }
+                        ]
+                    }
+                },
+                "title": {
+                    "type": "string"
+                },
+                "container-title": {
+                    "type": "string",
+                    "description": "Journal or publication name."
+                },
+                "year": {
+                    "type": "integer",
+                    "minimum": 1000,
+                    "maximum": 2100
+                },
+                "volume": {
+                    "type": [
+                        "string",
+                        "integer"
+                    ]
+                },
+                "issue": {
+                    "type": [
+                        "string",
+                        "integer"
+                    ]
+                },
+                "page": {
+                    "type": "string"
+                },
+                "DOI": {
+                    "type": "string"
+                },
+                "URL": {
+                    "type": "string",
+                    "format": "uri"
                 },
                 "notes": {
                     "type": "array",
@@ -174,30 +230,41 @@
             },
             "additionalProperties": false
         },
-        "decay_constant": {
+        "unit": {
             "type": "object",
             "required": [
-                "reference",
-                "value",
-                "uncertainty",
-                "units"
+                "unitful"
             ],
             "properties": {
-                "reference": {
+                "unit_unitful": {
                     "type": "string",
-                    "description": "Key into references object."
+                    "minLength": 1,
+                    "description": "Unitful.jl compatible string, e.g., 's^-1', 'μg/g', 'Mannum'."
                 },
+                "unit_machine": {
+                    "type": "string",
+                    "description": "Standard machine-readable string for APIs/non-Julia systems, e.g., 's-1', 'ug/g', 'Ma'."
+                }
+            },
+            "unevaluatedProperties": false
+        },
+        "quantity": {
+            "type": "object",
+            "required": [
+                "value",
+                "uncertainty"
+            ],
+            "properties": {
                 "value": {
-                    "type": "number",
-                    "inclusiveMinimum": 0
+                    "type": "number"
                 },
                 "uncertainty": {
                     "type": "number",
-                    "inclusiveMinimum": 0
+                    "minimum": 0,
+                    "description": "Absolute uncertainty. Coverage factor (k) = 1."
                 },
                 "units": {
-                    "type": "string",
-                    "const": "s^-1"
+                    "$ref": "#/$defs/unit"
                 },
                 "notes": {
                     "type": "array",
@@ -206,7 +273,41 @@
                     }
                 }
             },
-            "additionalProperties": false
+            "unevaluatedProperties": false
+        },
+        "decay_constant": {
+            "allOf": [
+                {
+                    "$ref": "#/$defs/quantity"
+                }
+            ],
+            "required": [
+                "reference",
+                "units"
+            ],
+            "properties": {
+                "reference": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z][A-Za-z0-9_]*$",
+                    "description": "Key into references object."
+                },
+                "units": {
+                    "allOf": [
+                        {
+                            "$ref": "#/$defs/unit"
+                        }
+                    ],
+                    "properties": {
+                        "unitful": {
+                            "const": "s^-1"
+                        },
+                        "ucum": {
+                            "const": "s-1"
+                        }
+                    }
+                }
+            },
+            "unevaluatedProperties": false
         },
         "decay_channel": {
             "type": "object",
@@ -239,23 +340,24 @@
                     ]
                 },
                 "branch": {
-                    "type": "object",
-                    "required": [
-                        "value",
-                        "uncertainty"
+                    "allOf": [
+                        {
+                            "$ref": "#/$defs/quantity"
+                        }
                     ],
                     "properties": {
                         "value": {
                             "type": "number",
                             "minimum": 0,
                             "maximum": 1
-                        },
-                        "uncertainty": {
-                            "type": "number",
-                            "inclusiveMinimum": 0
                         }
                     },
-                    "additionalProperties": false
+                    "not": {
+                        "required": [
+                            "units"
+                        ]
+                    },
+                    "unevaluatedProperties": false
                 },
                 "notes": {
                     "type": "array",
