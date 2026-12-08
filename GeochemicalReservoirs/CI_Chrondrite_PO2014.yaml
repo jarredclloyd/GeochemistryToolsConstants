@@ -11,34 +11,35 @@ schema_version: 1.0.0
 key: CI_CHONDRITE_PO2014
 name: CI-chondrite, Palme & O'Neill 2014
 reservoir: chondrite
-reference:
-  id: PalmeONeill2014
-  author:
-    - family: Palme
-      given: H.
-    - family: O'Neill
-      given: Hugh St C.
-  citation-key: PalmeONeill2014
-  container-title: Treatise on Geochemistry
-  DOI: 10.1016/B978-0-08-095975-7.00201-1
-  edition: "2"
-  editor:
-    - family: Holland
-      given: Heinrich D.
-    - family: Turekian
-      given: Karl K.
-  ISBN: 978-0-08-098300-4
-  issued:
-    - year: 2014
-      month: 1
-      day: 1
-  language: en-US
-  note:
-  page: 1–39
-  publisher: Elsevier
-  publisher-place: Oxford
-  title: Cosmochemical Estimates of Mantle Composition
-  type: chapter
+references:
+  PalmeONeill2014:
+    id: PalmeONeill2014
+    author:
+      - family: Palme
+        given: H.
+      - family: O'Neill
+        given: Hugh St C.
+    citation-key: PalmeONeill2014
+    container-title: Treatise on Geochemistry
+    DOI: 10.1016/B978-0-08-095975-7.00201-1
+    edition: "2"
+    editor:
+      - family: Holland
+        given: Heinrich D.
+      - family: Turekian
+        given: Karl K.
+    ISBN: 978-0-08-098300-4
+    issued:
+      - year: 2014
+        month: 1
+        day: 1
+    language: en-US
+    note:
+    page: 1–39
+    publisher: Elsevier
+    publisher-place: Oxford
+    title: Cosmochemical Estimates of Mantle Composition
+    type: chapter
 
 elemental_concentrations:
   U:

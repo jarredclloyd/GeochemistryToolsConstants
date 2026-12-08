@@ -10,7 +10,7 @@
         "key",
         "name",
         "reservoir",
-        "reference",
+        "references",
         "elemental_concentrations"
     ],
     "properties": {
@@ -34,8 +34,14 @@
             "type": "string",
             "description": "The reservoir classification or type of reference material (e.g., primitive_mantle, chondrite, n_morb)."
         },
-        "reference": {
-            "$ref": "#/$defs/reference"
+        "references": {
+            "type": "object",
+            "minProperties": 1,
+            "patternProperties": {
+                "^[A-Za-z][A-Za-z0-9_]*$": {
+                    "$ref": "#/$defs/reference"
+                }
+            }
         },
         "notes": {
             "type": "array",

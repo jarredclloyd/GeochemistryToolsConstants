@@ -11,27 +11,28 @@ schema_version: 1.0.0
 key: PAAS_PEA2012
 name: Post Archean Australian Shale
 reservoir: Shale
-reference:
-  id: PourmandEtAl2012
-  author:
-    - family: Pourmand
-      given: Ali
-    - family: Dauphas
-      given: Nicolas
-    - family: Ireland
-      given: Thomas J.
-  citation-key: PourmandEtAl2012
-  container-title: Chemical Geology
-  container-title-short: Chem. Geol.
-  DOI: 10.1016/j.chemgeo.2011.08.011
-  ISSN: "00092541"
-  issued:
-    - year: 2012
-  note:
-  page: 38–54
-  title: "A novel extraction chromatography and MC-ICP-MS technique for rapid analysis of REE, Sc and Y: Revising CI-chondrite and Post-Archean Australian Shale (PAAS) abundances"
-  type: article-journal
-  volume: 291
+references:
+  PourmandEtAl2012:
+    id: PourmandEtAl2012
+    author:
+      - family: Pourmand
+        given: Ali
+      - family: Dauphas
+        given: Nicolas
+      - family: Ireland
+        given: Thomas J.
+    citation-key: PourmandEtAl2012
+    container-title: Chemical Geology
+    container-title-short: Chem. Geol.
+    DOI: 10.1016/j.chemgeo.2011.08.011
+    ISSN: "00092541"
+    issued:
+      - year: 2012
+    note:
+    page: 38–54
+    title: "A novel extraction chromatography and MC-ICP-MS technique for rapid analysis of REE, Sc and Y: Revising CI-chondrite and Post-Archean Australian Shale (PAAS) abundances"
+    type: article-journal
+    volume: 291
 
 elemental_concentrations:
   Lu:
