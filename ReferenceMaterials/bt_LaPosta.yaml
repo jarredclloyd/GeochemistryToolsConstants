@@ -3,7 +3,7 @@
 #
 # SPDX-License-Identifier: CC-BY-4.0
 
-# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/GeochemistryReferenceMaterials.schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jarredclloyd/GeochemistryToolsConstants/refs/heads/main/Schemas/ReferenceMaterials.schema.json
 
 schema: GeochemistryReferenceMaterial
 schema_version: 1.0.0
