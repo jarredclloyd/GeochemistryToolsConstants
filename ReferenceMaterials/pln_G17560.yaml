@@ -161,6 +161,8 @@ references:
     citation-key: LloydEtAlInPrep
     title: "Orientation dependence and long-term reproducibility of Rb--Sr LA-ICP-MS geochronology in micas: A five-year assessment of reference materials"
     type: preprint
+    issued:
+      - year: 2027
 
   GilbertEtAl2026:
     id: GilbertEtAl2026
