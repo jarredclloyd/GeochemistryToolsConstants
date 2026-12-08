@@ -424,8 +424,8 @@ age_data:
 
 references:
   BCR2G_2022:
-    id: BCR2-G-2022
-    citation-key: BCR2-G-2022
+    id: BCR2_G_2022
+    citation-key: BCR2_G_202
     genre: Reference Material Information Sheet
     issued:
       - year: 2022
